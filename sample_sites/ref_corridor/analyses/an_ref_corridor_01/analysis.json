@@ -1,0 +1,6049 @@
+{
+  "analysis_id": "an_ref_corridor_01",
+  "status": "done",
+  "started_at": 1793168675.862564,
+  "stages": {
+    "candidates": {
+      "state": "done",
+      "progress": 1.0,
+      "detail": "6 candidate(s); ordering by Super"
+    },
+    "feasibility": {
+      "state": "done",
+      "progress": 1.0
+    },
+    "batches": {
+      "state": "done",
+      "progress": 1.0,
+      "detail": "54 batch(es), 40 episodes each"
+    },
+    "investigation": {
+      "state": "done",
+      "progress": 1.0,
+      "detail": "every simulated robot met the success threshold; nothing to investigate"
+    },
+    "optimizer": {
+      "state": "done",
+      "progress": 1.0,
+      "detail": "no robot needed layout changes"
+    },
+    "verdicts": {
+      "state": "done",
+      "progress": 1.0
+    },
+    "report": {
+      "state": "done",
+      "progress": 1.0
+    }
+  },
+  "inputs": {
+    "site_id": "ref_corridor",
+    "twin_id": "twin_ref_corridor_v1",
+    "twin_version": 1,
+    "robot_ids": [
+      "bear_servi",
+      "bear_servi_plus",
+      "keenon_dinerbot_t8",
+      "keenon_dinerbot_t9",
+      "keenon_w3",
+      "mir_mir100",
+      "mir_mir250",
+      "otto_100",
+      "pudu_bellabot",
+      "pudu_kettybot",
+      "pudu_pudubot_2",
+      "pudu_t300"
+    ],
+    "task": {
+      "type": "delivery",
+      "sequence": [
+        "DOCK",
+        "PICKUP",
+        "O4",
+        "O3",
+        "O2",
+        "O1",
+        "DOCK"
+      ]
+    },
+    "business": {
+      "staff_cost_per_hour": 20.0,
+      "task_hours_per_day": 2.0,
+      "days_per_week": 5,
+      "maintenance_pct_per_year": 10.0,
+      "currency": "USD",
+      "payload_kg": 10.0,
+      "note": "example operator inputs entered by the user (reference site)"
+    },
+    "budget": {
+      "max_robots": 6,
+      "densities": [
+        "quiet",
+        "normal",
+        "peak"
+      ],
+      "bounds": [
+        "optimistic",
+        "nominal",
+        "conservative"
+      ],
+      "episodes": 40,
+      "seed_base": 1000,
+      "max_total_episodes": null,
+      "investigate_max_robots": 2,
+      "optimizer_max_robots": 2,
+      "confirm_episodes": 50,
+      "llm_rounds": 6,
+      "max_workers": 11,
+      "optimizer": {
+        "screen_episodes": 30,
+        "confirm_episodes": 50,
+        "top_k_confirm": 3,
+        "top_k_combo": 2,
+        "max_objects": 4,
+        "max_moves_per_object": 8,
+        "max_episodes": 900
+      },
+      "investigation": {
+        "max_steps": 8,
+        "max_experiments": 6,
+        "probe_episodes": 30
+      },
+      "include_awaiting_review": true
+    },
+    "include_awaiting_review": true
+  },
+  "twin": {
+    "twin_id": "twin_ref_corridor_v1",
+    "site_id": "ref_corridor",
+    "version": 1,
+    "accuracy": {
+      "method": "reference_ground_truth",
+      "median_abs_err_m": 0.0,
+      "p90_abs_err_m": 0.0
+    },
+    "floor": {
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_polygon": [
+        [
+          0.014832972528886395,
+          0.010039148399467391
+        ],
+        [
+          16.014832972528886,
+          0.010039148399467391
+        ],
+        [
+          16.014832972528886,
+          1.8100391483994673
+        ],
+        [
+          0.014832972528886395,
+          1.8100391483994673
+        ]
+      ]
+    },
+    "occupancy": {
+      "uri": "sites/ref_corridor/twin_v1/occ.png",
+      "resolution_m": 0.025,
+      "origin_xy": [
+        -0.5,
+        -0.5
+      ],
+      "width": 681,
+      "height": 113,
+      "height_band_m": [
+        0.03,
+        2.0
+      ]
+    },
+    "primitives": [
+      {
+        "id": "DOOR_N1",
+        "type": "box",
+        "label": "door",
+        "pose": {
+          "xyz": [
+            2.4648329725288867,
+            1.9400391483994672,
+            1.05
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          0.8999999999999999,
+          0.040000000000000036,
+          2.1
+        ],
+        "movable": false,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      },
+      {
+        "id": "DOOR_N2",
+        "type": "box",
+        "label": "door",
+        "pose": {
+          "xyz": [
+            6.464832972528886,
+            1.9400391483994672,
+            1.05
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          0.9000000000000004,
+          0.040000000000000036,
+          2.1
+        ],
+        "movable": false,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      },
+      {
+        "id": "DOOR_N3",
+        "type": "box",
+        "label": "door",
+        "pose": {
+          "xyz": [
+            10.464832972528885,
+            1.9400391483994672,
+            1.05
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          0.9000000000000004,
+          0.040000000000000036,
+          2.1
+        ],
+        "movable": false,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      },
+      {
+        "id": "DOOR_S1",
+        "type": "box",
+        "label": "door",
+        "pose": {
+          "xyz": [
+            4.464832972528886,
+            -0.11996085160053262,
+            1.05
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          0.9000000000000004,
+          0.04000000000000001,
+          2.1
+        ],
+        "movable": false,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      },
+      {
+        "id": "DOOR_S2",
+        "type": "box",
+        "label": "door",
+        "pose": {
+          "xyz": [
+            12.464832972528885,
+            -0.11996085160053262,
+            1.05
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          0.9000000000000004,
+          0.04000000000000001,
+          2.1
+        ],
+        "movable": false,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      },
+      {
+        "id": "BENCH1",
+        "type": "box",
+        "label": "bench",
+        "pose": {
+          "xyz": [
+            8.264832972528886,
+            0.2350391483994674,
+            0.225
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          1.5,
+          0.45,
+          0.45
+        ],
+        "movable": true,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      },
+      {
+        "id": "PRINTER1",
+        "type": "box",
+        "label": "printer",
+        "pose": {
+          "xyz": [
+            14.514832972528886,
+            1.4600391483994672,
+            0.5
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          0.6,
+          0.6,
+          1.0
+        ],
+        "movable": false,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      },
+      {
+        "id": "COOLER1",
+        "type": "cylinder",
+        "label": "water_cooler",
+        "pose": {
+          "xyz": [
+            0.4148329725288864,
+            1.5100391483994673,
+            0.55
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          0.35,
+          0.35,
+          1.1
+        ],
+        "movable": true,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      },
+      {
+        "id": "PLANT1",
+        "type": "cylinder",
+        "label": "plant",
+        "pose": {
+          "xyz": [
+            11.614832972528886,
+            0.3100391483994674,
+            0.5
+          ],
+          "yaw": 0.0
+        },
+        "size": [
+          0.45,
+          0.45,
+          1.0
+        ],
+        "movable": true,
+        "fragile": false,
+        "confidence": 1.0,
+        "source": "reference"
+      }
+    ],
+    "thresholds": [],
+    "keepout_zones": [],
+    "clear_zones": [],
+    "waypoints": [
+      {
+        "id": "DOCK",
+        "xy": [
+          0.6148329725288864,
+          0.6100391483994674
+        ],
+        "yaw": 0.0,
+        "kind": "dock"
+      },
+      {
+        "id": "PICKUP",
+        "xy": [
+          14.514832972528886,
+          0.5600391483994674
+        ],
+        "yaw": 0.0,
+        "kind": "pickup"
+      },
+      {
+        "id": "O1",
+        "xy": [
+          2.4648329725288867,
+          1.4600391483994672
+        ],
+        "yaw": 0.0,
+        "kind": "dest"
+      },
+      {
+        "id": "O2",
+        "xy": [
+          4.464832972528886,
+          0.3600391483994674
+        ],
+        "yaw": 0.0,
+        "kind": "dest"
+      },
+      {
+        "id": "O3",
+        "xy": [
+          6.464832972528886,
+          1.4600391483994672
+        ],
+        "yaw": 0.0,
+        "kind": "dest"
+      },
+      {
+        "id": "O4",
+        "xy": [
+          10.464832972528885,
+          1.4600391483994672
+        ],
+        "yaw": 0.0,
+        "kind": "dest"
+      },
+      {
+        "id": "ENTRANCE",
+        "xy": [
+          4.464832972528886,
+          -0.06496085160053261
+        ],
+        "yaw": 0.0,
+        "kind": "entrance"
+      },
+      {
+        "id": "EXIT",
+        "xy": [
+          12.464832972528885,
+          -0.06496085160053261
+        ],
+        "yaw": 0.0,
+        "kind": "exit"
+      }
+    ],
+    "hazards": [],
+    "traffic": {
+      "source": "user_estimated",
+      "zones": [
+        {
+          "id": "west",
+          "polygon": [
+            [
+              0.014832972528886395,
+              0.010039148399467391
+            ],
+            [
+              3.0148329725288865,
+              0.010039148399467391
+            ],
+            [
+              3.0148329725288865,
+              1.8100391483994673
+            ],
+            [
+              0.014832972528886395,
+              1.8100391483994673
+            ]
+          ]
+        },
+        {
+          "id": "middle",
+          "polygon": [
+            [
+              5.014832972528886,
+              0.010039148399467391
+            ],
+            [
+              11.014832972528886,
+              0.010039148399467391
+            ],
+            [
+              11.014832972528886,
+              1.8100391483994673
+            ],
+            [
+              5.014832972528886,
+              1.8100391483994673
+            ]
+          ]
+        },
+        {
+          "id": "east",
+          "polygon": [
+            [
+              12.014832972528886,
+              0.010039148399467391
+            ],
+            [
+              16.014832972528886,
+              0.010039148399467391
+            ],
+            [
+              16.014832972528886,
+              1.8100391483994673
+            ],
+            [
+              12.014832972528886,
+              1.8100391483994673
+            ]
+          ]
+        }
+      ],
+      "od_pairs": [
+        [
+          "west",
+          "east",
+          0.4
+        ],
+        [
+          "east",
+          "west",
+          0.4
+        ],
+        [
+          "middle",
+          "west",
+          0.1
+        ],
+        [
+          "middle",
+          "east",
+          0.1
+        ]
+      ],
+      "persons_per_min": {
+        "quiet": 2.0,
+        "normal": 6.0,
+        "peak": 14.0
+      },
+      "walk_speed_mps": [
+        1.2,
+        0.25
+      ],
+      "heatmap_uri": null
+    },
+    "assets": {},
+    "geometry_source": "reference"
+  },
+  "notes": [],
+  "candidates": [
+    "keenon_dinerbot_t8",
+    "bear_servi",
+    "pudu_kettybot",
+    "keenon_w3",
+    "keenon_dinerbot_t9",
+    "pudu_t300"
+  ],
+  "candidate_details": [
+    {
+      "robot_id": "keenon_dinerbot_t8",
+      "vendor": "Keenon Robotics",
+      "model": "DINERBOT T8",
+      "class": "A_service",
+      "width_m": 0.384,
+      "route_gap_m": 1.15,
+      "spec_status": "human-reviewed",
+      "gap_margin_m": 0.766,
+      "notes": []
+    },
+    {
+      "robot_id": "bear_servi",
+      "vendor": "Bear Robotics",
+      "model": "Servi",
+      "class": "A_service",
+      "width_m": 0.445,
+      "route_gap_m": 1.15,
+      "spec_status": "human-reviewed",
+      "gap_margin_m": 0.705,
+      "notes": []
+    },
+    {
+      "robot_id": "pudu_kettybot",
+      "vendor": "Pudu Robotics",
+      "model": "KettyBot",
+      "class": "A_service",
+      "width_m": 0.45,
+      "route_gap_m": 1.15,
+      "spec_status": "human-reviewed",
+      "gap_margin_m": 0.7,
+      "notes": []
+    },
+    {
+      "robot_id": "keenon_w3",
+      "vendor": "Keenon Robotics",
+      "model": "W3",
+      "class": "A_service",
+      "width_m": 0.459,
+      "route_gap_m": 1.15,
+      "spec_status": "human-reviewed",
+      "gap_margin_m": 0.691,
+      "notes": []
+    },
+    {
+      "robot_id": "keenon_dinerbot_t9",
+      "vendor": "Keenon Robotics",
+      "model": "DINERBOT T9",
+      "class": "A_service",
+      "width_m": 0.5,
+      "route_gap_m": 1.15,
+      "spec_status": "human-reviewed",
+      "gap_margin_m": 0.65,
+      "notes": []
+    },
+    {
+      "robot_id": "pudu_t300",
+      "vendor": "Pudu Robotics",
+      "model": "T300",
+      "class": "B_amr",
+      "width_m": 0.5,
+      "route_gap_m": 1.15,
+      "spec_status": "human-reviewed",
+      "gap_margin_m": 0.65,
+      "notes": []
+    }
+  ],
+  "robots": {
+    "keenon_dinerbot_t8": {
+      "robot_id": "keenon_dinerbot_t8",
+      "class": "A_service",
+      "vendor": "Keenon Robotics",
+      "model": "DINERBOT T8",
+      "footprint_polygon_m": [
+        [
+          0.234,
+          0.192
+        ],
+        [
+          -0.234,
+          0.192
+        ],
+        [
+          -0.234,
+          -0.192
+        ],
+        [
+          0.234,
+          -0.192
+        ]
+      ],
+      "footprint_approx": true,
+      "height_m": 1.111,
+      "drive": "diff_drive",
+      "in_place_rotation": true,
+      "min_turn_radius_m": 0.0,
+      "max_speed_mps": 1.0,
+      "nominal_speed_mps": null,
+      "max_threshold_m": null,
+      "max_slope_deg": 5.0,
+      "min_aisle_width_vendor_m": 0.55,
+      "payload_kg": 20.0,
+      "runtime_h": 15.0,
+      "safety_stop_distance_m": null,
+      "price": {
+        "value": null,
+        "currency": "USD",
+        "is_public": false,
+        "note": "price on request",
+        "source_url": null
+      },
+      "fields_sources": {
+        "footprint_polygon_m": {
+          "url": "https://www.keenon.com/en/product/T8",
+          "quote": "Dimensions(WxDxH) 38.4x46.8x111.1cm",
+          "retrieved_at": "2026-10-27T13:49:49Z"
+        },
+        "height_m": {
+          "url": "https://www.keenon.com/en/product/T8",
+          "quote": "Dimensions(WxDxH) 38.4x46.8x111.1cm",
+          "retrieved_at": "2026-10-27T13:49:49Z"
+        },
+        "max_speed_mps": {
+          "url": "https://www.keenon.com/en/product/T8",
+          "quote": "Moving Speed 1.0m/s (3.28ft/s)",
+          "retrieved_at": "2026-10-27T13:49:49Z"
+        },
+        "max_slope_deg": {
+          "url": "https://www.keenon.com/en/product/T8",
+          "quote": "Slope Angle 5\u00b0",
+          "retrieved_at": "2026-10-27T13:49:49Z"
+        },
+        "payload_kg": {
+          "url": "https://www.keenon.com/en/product/T8",
+          "quote": "Total Load Capacity 20 kg (44 lbs)",
+          "retrieved_at": "2026-10-27T13:49:49Z"
+        },
+        "runtime_h": {
+          "url": "https://www.keenon.com/en/product/T8",
+          "quote": "Battery Life Up to 15h",
+          "retrieved_at": "2026-10-27T13:49:49Z"
+        },
+        "min_aisle_width_vendor_m": {
+          "url": "https://www.keenon.com/en/product/T8",
+          "quote": "Minimum Passage Width 55 cm",
+          "retrieved_at": "2026-10-27T13:49:49Z"
+        }
+      },
+      "verified_by_human": true,
+      "notes": "{\"agent_quote_validated\": true, \"review_status\": \"reviewed\", \"extractor\": [\"agent-researched quotes (initial catalog), checked by agents.catalog_builder.validate\"], \"sources_considered\": [\"https://www.keenon.com/en/product/T8\"], \"null_fields\": [\"nominal_speed_mps\", \"max_threshold_m\", \"safety_stop_distance_m\"], \"rejected_fields\": [], \"conflicts\": [], \"comments\": [\"runtime is the vendor's 'up to' figure; the page notes battery claims vary with use\", \"drive and in_place_rotation are schema defaults; accepted in the human review on 2026-10-28\", \"footprint is the vendor's L x W bounding rectangle centred on the body\"], \"live_check\": {\"date\": \"2026-10-27\", \"pipeline\": \"Tavily Search -> Tavily Extract -> Nemotron Nano -> verbatim validator\", \"pages\": [\"https://www.keenon.com/en/product/T8\", \"https://doc.keenonrobot.com/dashboard/en/foods/t8\", \"https://robotsourced.com/robots/service/keenon-t8\", \"https://www.dentrealstore.com/products/dinerbot-t8-service-robot\"], \"fields_agreeing\": [\"footprint_polygon_m\", \"height_m\", \"max_speed_mps\", \"max_slope_deg\", \"min_aisle_width_vendor_m\", \"payload_kg\", \"runtime_h\"], \"fields_added\": [], \"values_differing\": [], \"fields_rejected_by_validator\": 1, \"other_pages_differing\": []}, \"candidate_fields\": [{\"field\": \"max_threshold_m\", \"value\": 0.01, \"url\": \"https://somebots.com/en/robots/trays-t8/keenon-T8\", \"quote\": \"avoid steps over 1 cm\", \"retrieved_at\": \"2026-10-27T17:29:00Z\", \"status\": \"passed the validator; not applied\", \"why\": \"a reseller page (somebots.com) words it as operating advice, not a vendor capability; with 0.01 m the simulator treats the reference cafe thresholds as impassable for this robot, so a reviewer should confirm the vendor figure first\"}]}"
+    },
+    "bear_servi": {
+      "robot_id": "bear_servi",
+      "class": "A_service",
+      "vendor": "Bear Robotics",
+      "model": "Servi",
+      "footprint_polygon_m": [
+        [
+          0.215,
+          0.2225
+        ],
+        [
+          -0.215,
+          0.2225
+        ],
+        [
+          -0.215,
+          -0.2225
+        ],
+        [
+          0.215,
+          -0.2225
+        ]
+      ],
+      "footprint_approx": true,
+      "height_m": 1.046,
+      "drive": "diff_drive",
+      "in_place_rotation": true,
+      "min_turn_radius_m": 0.0,
+      "max_speed_mps": 1.2,
+      "nominal_speed_mps": null,
+      "max_threshold_m": null,
+      "max_slope_deg": null,
+      "min_aisle_width_vendor_m": null,
+      "payload_kg": 30.0,
+      "runtime_h": 10.0,
+      "safety_stop_distance_m": null,
+      "price": {
+        "value": null,
+        "currency": "USD",
+        "is_public": false,
+        "note": "price on request",
+        "source_url": "https://www.bearrobotics.ai/faq"
+      },
+      "fields_sources": {
+        "footprint_polygon_m": {
+          "url": "https://www.bearrobotics.ai/servi",
+          "quote": "17.5 \u00d7 16.9 \u00d7 41.2 in (44.5 \u00d7 43 \u00d7 104.6 cm)",
+          "retrieved_at": "2026-10-27T13:51:40Z"
+        },
+        "height_m": {
+          "url": "https://www.bearrobotics.ai/servi",
+          "quote": "17.5 \u00d7 16.9 \u00d7 41.2 in (44.5 \u00d7 43 \u00d7 104.6 cm)",
+          "retrieved_at": "2026-10-27T13:51:40Z"
+        },
+        "max_speed_mps": {
+          "url": "https://www.bearrobotics.ai/servi",
+          "quote": "Drive speed 0.1~1.2 m/s",
+          "retrieved_at": "2026-10-27T13:51:40Z"
+        },
+        "payload_kg": {
+          "url": "https://www.bearrobotics.ai/servi",
+          "quote": "22 lb (10kg) per tray, total 66 lb (30kg)",
+          "retrieved_at": "2026-10-27T13:51:40Z"
+        },
+        "runtime_h": {
+          "url": "https://www.bearrobotics.ai/servi",
+          "quote": "Battery life 10-12 hrs",
+          "retrieved_at": "2026-10-27T13:51:40Z"
+        },
+        "price": {
+          "url": "https://www.bearrobotics.ai/faq",
+          "quote": "Costs can vary depending on certain conditions.",
+          "retrieved_at": "2026-10-27T13:49:53Z"
+        }
+      },
+      "verified_by_human": true,
+      "notes": "{\"agent_quote_validated\": true, \"review_status\": \"reviewed\", \"extractor\": [\"agent-researched quotes (initial catalog), checked by agents.catalog_builder.validate\"], \"sources_considered\": [\"https://www.bearrobotics.ai/servi\", \"https://www.bearrobotics.ai/faq\"], \"null_fields\": [\"nominal_speed_mps\", \"max_threshold_m\", \"max_slope_deg\", \"min_aisle_width_vendor_m\", \"safety_stop_distance_m\"], \"rejected_fields\": [], \"conflicts\": [], \"comments\": [\"specs are the first Servi column on the page (2 trays, 1 bus tub)\", \"runtime is the lower end of the vendor's 10-12 hrs range\", \"drive and in_place_rotation are schema defaults; accepted in the human review on 2026-10-28\", \"footprint is the vendor's L x W bounding rectangle centred on the body\"], \"live_check\": {\"date\": \"2026-10-27\", \"pipeline\": \"Tavily Search -> Tavily Extract -> Nemotron Nano -> verbatim validator\", \"pages\": [\"https://www.bearrobotics.ai/servi\", \"https://restauranttools.ai/tools/bear-robotics\", \"https://www.therobotreport.com/servi-bussing-robot-product-bear-robotics-softbank-partnership\", \"https://www.softbankrobotics.com/news/20200928a\"], \"fields_agreeing\": [\"footprint_polygon_m\", \"height_m\", \"max_speed_mps\", \"payload_kg\", \"runtime_h\"], \"fields_added\": [], \"values_differing\": [], \"fields_rejected_by_validator\": 1, \"other_pages_differing\": [{\"field\": \"runtime_h\", \"value\": 8.0, \"url\": \"https://restauranttools.ai/tools/bear-robotics\"}], \"note\": \"A first live run ranked a sibling model's page (Servi Plus) above this model's page; values from that page were not used. The search ranking now puts pages that name the exact model first, and the re-run agrees with the catalog.\"}}"
+    },
+    "pudu_kettybot": {
+      "robot_id": "pudu_kettybot",
+      "class": "A_service",
+      "vendor": "Pudu Robotics",
+      "model": "KettyBot",
+      "footprint_polygon_m": [
+        [
+          0.2175,
+          0.225
+        ],
+        [
+          -0.2175,
+          0.225
+        ],
+        [
+          -0.2175,
+          -0.225
+        ],
+        [
+          0.2175,
+          -0.225
+        ]
+      ],
+      "footprint_approx": true,
+      "height_m": 1.12,
+      "drive": "diff_drive",
+      "in_place_rotation": true,
+      "min_turn_radius_m": 0.0,
+      "max_speed_mps": 1.2,
+      "nominal_speed_mps": null,
+      "max_threshold_m": 0.005,
+      "max_slope_deg": 5.0,
+      "min_aisle_width_vendor_m": 0.55,
+      "payload_kg": 30.0,
+      "runtime_h": 8.0,
+      "safety_stop_distance_m": null,
+      "price": {
+        "value": null,
+        "currency": "USD",
+        "is_public": false,
+        "note": "price on request",
+        "source_url": null
+      },
+      "fields_sources": {
+        "max_speed_mps": {
+          "url": "https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf",
+          "quote": "Set the delivery speed and cruise speed with the options of 0.5m/s\u20141.2m/s.",
+          "retrieved_at": "2026-10-27T17:40:54Z"
+        },
+        "payload_kg": {
+          "url": "https://robotsourced.com/robots/service/pudu-kettybot",
+          "quote": "Payload 30 kg",
+          "retrieved_at": "2026-10-27T17:40:54Z"
+        },
+        "runtime_h": {
+          "url": "https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf",
+          "quote": "4.5h >8h",
+          "retrieved_at": "2026-10-27T17:40:54Z"
+        },
+        "max_threshold_m": {
+          "url": "https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf",
+          "quote": "Make sure that the protrusions are no more than 0.5cm high",
+          "retrieved_at": "2026-10-27T17:40:54Z"
+        },
+        "max_slope_deg": {
+          "url": "https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf",
+          "quote": "The maximum possible slope is 5\u00b0 for the robot",
+          "retrieved_at": "2026-10-27T17:40:54Z"
+        },
+        "min_aisle_width_vendor_m": {
+          "url": "https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf",
+          "quote": "Minimum pass width 0.55m",
+          "retrieved_at": "2026-10-27T17:40:54Z"
+        },
+        "height_m": {
+          "url": "https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf",
+          "quote": "435*450*1120 (mm)",
+          "retrieved_at": "2026-10-27T17:40:54Z"
+        },
+        "footprint_polygon_m": {
+          "url": "https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf",
+          "quote": "435*450*1120 (mm)",
+          "retrieved_at": "2026-10-27T17:40:54Z"
+        }
+      },
+      "verified_by_human": true,
+      "notes": "{\"agent_quote_validated\": true, \"review_status\": \"reviewed\", \"extractor\": [\"llm_nano\"], \"sources_considered\": [\"https://robotsourced.com/robots/service/pudu-kettybot\", \"https://www.generationrobots.com/en/404251-pudu-kettybot-home-robot.html\", \"https://todorobotics.com/feeds/category/kettybot-pudu-price\", \"https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf\"], \"null_fields\": [\"nominal_speed_mps\", \"safety_stop_distance_m\"], \"rejected_fields\": [{\"field\": \"runtime_h\", \"url\": \"https://todorobotics.com/feeds/category/kettybot-pudu-price\", \"reason\": \"no time quantity in quote equals 8\", \"quote\": \"8+ hour runtime\"}, {\"field\": \"payload_kg\", \"url\": \"https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf\", \"reason\": \"the 10 in the quote is labelled as another item\", \"quote\": \"10kg/tray\"}, {\"field\": \"min_turn_radius_m\", \"url\": \"https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf\", \"reason\": \"unit: unknown unit ''\", \"quote\": null}], \"conflicts\": [{\"field\": \"max_speed_mps\", \"kept\": 1.2, \"kept_url\": \"https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf\", \"other\": 0.9, \"other_url\": \"https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf\", \"detail\": \"speed setting range vs spec-table cruise speed\"}, {\"field\": \"runtime_h\", \"kept\": 8.0, \"kept_url\": \"https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf\", \"other\": 10.0, \"other_url\": \"https://robotsourced.com/robots/service/pudu-kettybot\"}], \"comments\": [\"built by the live pipeline; the KettyBot Pro is a separate model and its pages were not used\", \"max_speed_mps: the user manual's speed setting range tops out at 1.2 m/s; its specification table lists cruise speed 'Adjustable between 0.5~0.9m/s'. A reseller page (robotsourced.com) also states 1.2 m/s\", \"runtime_h: the user manual's specification table states battery life '>8h' (charging time 4.5h precedes it in the same column dump); we keep the lower bound 8 h. A reseller page (robotsourced.com) states 10 h\", \"payload_kg comes from a reseller page (robotsourced.com); the user manual gives 10 kg per tray with two trays plus a storage basket and no total, and the same reseller page lists a robot weight (55 kg) that differs from the manual (38 kg), so please confirm the total payload with the vendor\", \"dimensions order in the manual is not labelled; read as length x width x height\", \"the user manual is a Pudu document hosted by a distributor\", \"drive and in_place_rotation are schema defaults; accepted in the human review on 2026-10-28\", \"footprint is the vendor's L x W bounding rectangle centred on the body\", \"price: the live pipeline found a price-related line on a third-party page (www.generationrobots.com); we take no third-party prices, so the price stays on request\"], \"live_check\": {\"date\": \"2026-10-27\", \"pipeline\": \"Tavily Search -> Tavily Extract -> Nemotron Nano -> verbatim validator\", \"pages\": [\"https://robotsourced.com/robots/service/pudu-kettybot\", \"https://www.generationrobots.com/en/404251-pudu-kettybot-home-robot.html\", \"https://todorobotics.com/feeds/category/kettybot-pudu-price\", \"https://6083570.fs1.hubspotusercontent-na1.net/hubfs/6083570/2022%20Robotics/Kettybot%20User%20Manual.pdf\"], \"fields_rejected_by_validator\": 3}}"
+    },
+    "keenon_w3": {
+      "robot_id": "keenon_w3",
+      "class": "A_service",
+      "vendor": "Keenon Robotics",
+      "model": "W3",
+      "footprint_polygon_m": [
+        [
+          0.2745,
+          0.2295
+        ],
+        [
+          -0.2745,
+          0.2295
+        ],
+        [
+          -0.2745,
+          -0.2295
+        ],
+        [
+          0.2745,
+          -0.2295
+        ]
+      ],
+      "footprint_approx": true,
+      "height_m": 1.081,
+      "drive": "diff_drive",
+      "in_place_rotation": true,
+      "min_turn_radius_m": 0.0,
+      "max_speed_mps": 0.8,
+      "nominal_speed_mps": null,
+      "max_threshold_m": null,
+      "max_slope_deg": 7.0,
+      "min_aisle_width_vendor_m": 0.7,
+      "payload_kg": 20.0,
+      "runtime_h": 12.0,
+      "safety_stop_distance_m": null,
+      "price": {
+        "value": null,
+        "currency": "USD",
+        "is_public": false,
+        "note": "price on request",
+        "source_url": null
+      },
+      "fields_sources": {
+        "max_speed_mps": {
+          "url": "https://www.keenon.com/en/product/W3",
+          "quote": "Max. Moving Speed 0.8m/s (2.63ft/s)",
+          "retrieved_at": "2026-10-27T17:39:25Z"
+        },
+        "max_slope_deg": {
+          "url": "https://www.keenon.com/en/product/W3",
+          "quote": "Slope Angle 7\u00b0",
+          "retrieved_at": "2026-10-27T17:39:25Z"
+        },
+        "min_aisle_width_vendor_m": {
+          "url": "https://www.keenon.com/en/product/W3",
+          "quote": "Minimum Passage Width 70cm(27.56\")",
+          "retrieved_at": "2026-10-27T17:39:25Z"
+        },
+        "payload_kg": {
+          "url": "https://www.keenon.com/en/product/W3",
+          "quote": "Total Load Capacity 20kg (44lbs)",
+          "retrieved_at": "2026-10-27T17:39:25Z"
+        },
+        "height_m": {
+          "url": "https://www.keenon.com/en/product/W3",
+          "quote": "Dimensions(WxDxH) 45.9 x 54.9 x 108.1 cm(18.07\" x 21.61\" x 42.56\")",
+          "retrieved_at": "2026-10-27T17:39:25Z"
+        },
+        "footprint_polygon_m": {
+          "url": "https://www.keenon.com/en/product/W3",
+          "quote": "Dimensions(WxDxH) 45.9 x 54.9 x 108.1 cm(18.07\" x 21.61\" x 42.56\")",
+          "retrieved_at": "2026-10-27T17:39:25Z"
+        },
+        "runtime_h": {
+          "url": "https://www.robotlab.com/store/keenon-w3",
+          "quote": "Battery Runtime Up to 12 hours",
+          "retrieved_at": "2026-10-27T17:39:25Z"
+        }
+      },
+      "verified_by_human": true,
+      "notes": "{\"agent_quote_validated\": true, \"review_status\": \"reviewed\", \"extractor\": [\"llm_nano\"], \"sources_considered\": [\"https://www.keenon.com/en/product/W3\", \"https://antonrobots.com/keenon-butlerbot-w3-review\", \"https://www.robotlab.com/store/keenon-w3\", \"https://www.dentrealstore.com/products/butlerbot-w3-service-robot\"], \"null_fields\": [\"nominal_speed_mps\", \"max_threshold_m\", \"safety_stop_distance_m\"], \"rejected_fields\": [{\"field\": \"runtime_h\", \"url\": \"https://www.keenon.com/en/product/W3\", \"reason\": \"no time quantity in quote equals 12\", \"quote\": \"Battery Life Up to12h\"}, {\"field\": \"runtime_h\", \"url\": \"https://antonrobots.com/keenon-butlerbot-w3-review\", \"reason\": \"quote not found in page text\", \"quote\": \"Published battery life up to 12 hours\"}], \"conflicts\": [], \"comments\": [\"built by the live pipeline; KEENON markets this robot as BUTLERBOT W3\", \"runtime is the reseller's 'Up to 12 hours' (robotlab.com); the vendor page shows the same figure as 'Up to12h', which the number reader does not split, so it is not the cited quote\", \"footprint is read from the vendor's W x D x H order (D = length)\", \"drive and in_place_rotation are schema defaults; accepted in the human review on 2026-10-28\", \"footprint is the vendor's L x W bounding rectangle centred on the body\", \"price: the live pipeline found a price-related line on a third-party page (antonrobots.com); we take no third-party prices, so the price stays on request\"], \"live_check\": {\"date\": \"2026-10-27\", \"pipeline\": \"Tavily Search -> Tavily Extract -> Nemotron Nano -> verbatim validator\", \"pages\": [\"https://www.keenon.com/en/product/W3\", \"https://antonrobots.com/keenon-butlerbot-w3-review\", \"https://www.robotlab.com/store/keenon-w3\", \"https://www.dentrealstore.com/products/butlerbot-w3-service-robot\"], \"fields_rejected_by_validator\": 2}}"
+    },
+    "keenon_dinerbot_t9": {
+      "robot_id": "keenon_dinerbot_t9",
+      "class": "A_service",
+      "vendor": "Keenon Robotics",
+      "model": "DINERBOT T9",
+      "footprint_polygon_m": [
+        [
+          0.2635,
+          0.25
+        ],
+        [
+          -0.2635,
+          0.25
+        ],
+        [
+          -0.2635,
+          -0.25
+        ],
+        [
+          0.2635,
+          -0.25
+        ]
+      ],
+      "footprint_approx": true,
+      "height_m": 1.266,
+      "drive": "diff_drive",
+      "in_place_rotation": true,
+      "min_turn_radius_m": 0.0,
+      "max_speed_mps": 1.0,
+      "nominal_speed_mps": null,
+      "max_threshold_m": null,
+      "max_slope_deg": 5.0,
+      "min_aisle_width_vendor_m": 0.7,
+      "payload_kg": 40.0,
+      "runtime_h": 18.0,
+      "safety_stop_distance_m": null,
+      "price": {
+        "value": null,
+        "currency": "USD",
+        "is_public": false,
+        "note": "price on request",
+        "source_url": null
+      },
+      "fields_sources": {
+        "footprint_polygon_m": {
+          "url": "https://www.keenon.com/en/product/T9",
+          "quote": "Dimensions(WxDxH) 50.0 x 52.7 x 126.6cm",
+          "retrieved_at": "2026-10-27T13:51:43Z"
+        },
+        "height_m": {
+          "url": "https://www.keenon.com/en/product/T9",
+          "quote": "Dimensions(WxDxH) 50.0 x 52.7 x 126.6cm",
+          "retrieved_at": "2026-10-27T13:51:43Z"
+        },
+        "max_speed_mps": {
+          "url": "https://www.keenon.com/en/product/T9",
+          "quote": "Moving Speed 0.1-1.0 m/s",
+          "retrieved_at": "2026-10-27T13:51:43Z"
+        },
+        "runtime_h": {
+          "url": "https://www.keenon.com/en/product/T9",
+          "quote": "Battery Life Up to 18h",
+          "retrieved_at": "2026-10-27T13:51:43Z"
+        },
+        "max_slope_deg": {
+          "url": "https://www.keenon.com/en/product/T9",
+          "quote": "Slope Angle 5\u00b0",
+          "retrieved_at": "2026-10-27T13:51:43Z"
+        },
+        "payload_kg": {
+          "url": "https://www.keenon.com/en/product/T9",
+          "quote": "Total Load Capacity 40kg (88lbs)",
+          "retrieved_at": "2026-10-27T13:51:43Z"
+        },
+        "min_aisle_width_vendor_m": {
+          "url": "https://www.keenon.com/en/product/T9",
+          "quote": "Minimum Passage Width 70cm",
+          "retrieved_at": "2026-10-27T13:51:43Z"
+        }
+      },
+      "verified_by_human": true,
+      "notes": "{\"agent_quote_validated\": true, \"review_status\": \"reviewed\", \"extractor\": [\"agent-researched quotes (initial catalog), checked by agents.catalog_builder.validate\"], \"sources_considered\": [\"https://www.keenon.com/en/product/T9\"], \"null_fields\": [\"nominal_speed_mps\", \"max_threshold_m\", \"safety_stop_distance_m\"], \"rejected_fields\": [], \"conflicts\": [], \"comments\": [\"runtime is the vendor's 'up to' figure; the page notes battery claims vary with use\", \"drive and in_place_rotation are schema defaults; accepted in the human review on 2026-10-28\", \"footprint is the vendor's L x W bounding rectangle centred on the body\"], \"live_check\": {\"date\": \"2026-10-27\", \"pipeline\": \"Tavily Search -> Tavily Extract -> Nemotron Nano -> verbatim validator\", \"pages\": [\"https://www.keenon.com/en/product/T9\", \"https://www.robotsinternational.com/Keenon-DINERBOT-T9.htm\", \"https://sonnyrobotics.com/products/keenon-t9\", \"https://www.robomarket.ae/robots/dinerbot-t9\"], \"fields_agreeing\": [\"footprint_polygon_m\", \"height_m\", \"max_speed_mps\", \"max_slope_deg\", \"min_aisle_width_vendor_m\", \"payload_kg\", \"runtime_h\"], \"fields_added\": [], \"values_differing\": [], \"fields_rejected_by_validator\": 3, \"other_pages_differing\": [{\"field\": \"max_speed_mps\", \"value\": 0.8, \"url\": \"https://sonnyrobotics.com/products/keenon-t9\"}]}}"
+    },
+    "pudu_t300": {
+      "robot_id": "pudu_t300",
+      "class": "B_amr",
+      "vendor": "Pudu Robotics",
+      "model": "T300",
+      "footprint_polygon_m": [
+        [
+          0.4175,
+          0.25
+        ],
+        [
+          -0.4175,
+          0.25
+        ],
+        [
+          -0.4175,
+          -0.25
+        ],
+        [
+          0.4175,
+          -0.25
+        ]
+      ],
+      "footprint_approx": true,
+      "height_m": 1.35,
+      "drive": "diff_drive",
+      "in_place_rotation": true,
+      "min_turn_radius_m": 0.0,
+      "max_speed_mps": 1.2,
+      "nominal_speed_mps": null,
+      "max_threshold_m": 0.02,
+      "max_slope_deg": null,
+      "min_aisle_width_vendor_m": 0.6,
+      "payload_kg": 300.0,
+      "runtime_h": 8.0,
+      "safety_stop_distance_m": null,
+      "price": {
+        "value": null,
+        "currency": "USD",
+        "is_public": false,
+        "note": "price on request",
+        "source_url": null
+      },
+      "fields_sources": {
+        "footprint_polygon_m": {
+          "url": "https://www.pudurobotics.com/en/products/pudut300",
+          "quote": "835 mm * 500 mm * 1350 mm",
+          "retrieved_at": "2026-10-27T13:53:27Z"
+        },
+        "height_m": {
+          "url": "https://www.pudurobotics.com/en/products/pudut300",
+          "quote": "835 mm * 500 mm * 1350 mm",
+          "retrieved_at": "2026-10-27T13:53:27Z"
+        },
+        "max_speed_mps": {
+          "url": "https://www.pudurobotics.com/en/products/pudut300",
+          "quote": "Max. Speed 1.2 m/s",
+          "retrieved_at": "2026-10-27T13:53:27Z"
+        },
+        "payload_kg": {
+          "url": "https://www.pudurobotics.com/en/products/pudut300",
+          "quote": "Maximum load 300 kg",
+          "retrieved_at": "2026-10-27T13:53:27Z"
+        },
+        "max_threshold_m": {
+          "url": "https://www.pudurobotics.com/en/products/pudut300",
+          "quote": "Threshold Overcoming Height 20 mm",
+          "retrieved_at": "2026-10-27T13:53:27Z"
+        },
+        "min_aisle_width_vendor_m": {
+          "url": "https://www.pudurobotics.com/en/products/pudut300",
+          "quote": "Path Clearance \u226560 cm",
+          "retrieved_at": "2026-10-27T13:53:27Z"
+        },
+        "runtime_h": {
+          "url": "https://www.pudurobotics.com/en/products/pudut300",
+          "quote": "Run-time (Full Load) 8 h",
+          "retrieved_at": "2026-10-27T13:53:27Z"
+        }
+      },
+      "verified_by_human": true,
+      "notes": "{\"agent_quote_validated\": true, \"review_status\": \"reviewed\", \"extractor\": [\"agent-researched quotes (initial catalog), checked by agents.catalog_builder.validate\"], \"sources_considered\": [\"https://www.pudurobotics.com/en/products/pudut300\"], \"null_fields\": [\"nominal_speed_mps\", \"max_slope_deg\", \"safety_stop_distance_m\"], \"rejected_fields\": [], \"conflicts\": [], \"comments\": [\"values are the 'PUDU T300 Standard' column (the Lifting variant differs in weight and path width)\", \"runtime is the full-load figure; the page lists 12 h with no load\", \"dimensions order on page is not labelled; read as length x width x height\", \"drive and in_place_rotation are schema defaults; accepted in the human review on 2026-10-28\", \"footprint is the vendor's L x W bounding rectangle centred on the body\"], \"live_check\": {\"date\": \"2026-10-27\", \"pipeline\": \"Tavily Search -> Tavily Extract -> Nemotron Nano -> verbatim validator\", \"pages\": [\"https://www.pudurobotics.com/en/products/pudut300\", \"https://www.pudurobotics.com/en/news/pudu-t300-amr-powers-ennoconn-ems-logistics-case-study\", \"https://www.pudurobotics.com/en/news/904\", \"https://cdn.robotshop.com/media/P/Pud/RB-Pud-04/pdf/pudu-t300-20240828-operational-guide.pdf\"], \"fields_agreeing\": [\"footprint_polygon_m\", \"height_m\", \"max_speed_mps\", \"max_threshold_m\", \"min_aisle_width_vendor_m\", \"payload_kg\", \"runtime_h\"], \"fields_added\": [], \"values_differing\": [], \"fields_rejected_by_validator\": 4, \"other_pages_differing\": [{\"field\": \"runtime_h\", \"value\": 6.0, \"url\": \"https://cdn.robotshop.com/media/P/Pud/RB-Pud-04/pdf/pudu-t300-20240828-operational-guide.pdf\"}]}}"
+    }
+  },
+  "excluded": [
+    {
+      "robot_id": "bear_servi_plus",
+      "rule": "budget",
+      "reason": "budget allows 6 robots"
+    },
+    {
+      "robot_id": "pudu_pudubot_2",
+      "rule": "budget",
+      "reason": "budget allows 6 robots"
+    },
+    {
+      "robot_id": "pudu_bellabot",
+      "rule": "budget",
+      "reason": "budget allows 6 robots"
+    },
+    {
+      "robot_id": "otto_100",
+      "rule": "budget",
+      "reason": "budget allows 6 robots"
+    },
+    {
+      "robot_id": "mir_mir100",
+      "rule": "budget",
+      "reason": "budget allows 6 robots"
+    },
+    {
+      "robot_id": "mir_mir250",
+      "rule": "budget",
+      "reason": "budget allows 6 robots"
+    }
+  ],
+  "candidate_explanations": {
+    "keenon_dinerbot_t8": "Narrowest width and largest gap margin give it the most clearance for tight corridor navigation.",
+    "bear_servi": "Strong gap margin and proven service-class design make it a reliable second choice for corridor tasks.",
+    "pudu_kettybot": "Competitive width and gap margin with a solid service robot track record.",
+    "keenon_w3": "Slightly wider than the top three but still offers comfortable clearance for the corridor route.",
+    "keenon_dinerbot_t9": "Wider footprint reduces margin but remains viable as a service-class robot for this task.",
+    "pudu_t300": "Largest width among candidates with the smallest gap margin, making it the least promising for tight corridor navigation."
+  },
+  "feasibility": {
+    "keenon_dinerbot_t8": {
+      "robot_id": "keenon_dinerbot_t8",
+      "twin_id": "twin_ref_corridor_v1",
+      "twin_version": 1,
+      "legs": [
+        {
+          "from_wp": "DOCK",
+          "to_wp": "PICKUP",
+          "reachable": true,
+          "narrowest_gap_m": 1.157,
+          "required_gap_m": 0.384,
+          "narrowest_xy": [
+            14.252,
+            0.677
+          ],
+          "path_length_m": 13.968,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "PICKUP",
+          "to_wp": "O4",
+          "reachable": true,
+          "narrowest_gap_m": 1.1504,
+          "required_gap_m": 0.384,
+          "narrowest_xy": [
+            14.331,
+            0.685
+          ],
+          "path_length_m": 4.134,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O4",
+          "to_wp": "O3",
+          "reachable": true,
+          "narrowest_gap_m": 1.325,
+          "required_gap_m": 0.384,
+          "narrowest_xy": [
+            9.022,
+            1.469
+          ],
+          "path_length_m": 4.012,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O3",
+          "to_wp": "O2",
+          "reachable": true,
+          "narrowest_gap_m": 1.9,
+          "required_gap_m": 0.384,
+          "narrowest_xy": [
+            6.695,
+            1.469
+          ],
+          "path_length_m": 2.284,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O2",
+          "to_wp": "O1",
+          "reachable": true,
+          "narrowest_gap_m": 1.8933,
+          "required_gap_m": 0.384,
+          "narrowest_xy": [
+            3.461,
+            0.897
+          ],
+          "path_length_m": 2.28,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O1",
+          "to_wp": "DOCK",
+          "reachable": true,
+          "narrowest_gap_m": 1.3568,
+          "required_gap_m": 0.384,
+          "narrowest_xy": [
+            0.577,
+            0.623
+          ],
+          "path_length_m": 2.064,
+          "blocking_threshold": null,
+          "reason": ""
+        }
+      ],
+      "all_reachable": true
+    },
+    "bear_servi": {
+      "robot_id": "bear_servi",
+      "twin_id": "twin_ref_corridor_v1",
+      "twin_version": 1,
+      "legs": [
+        {
+          "from_wp": "DOCK",
+          "to_wp": "PICKUP",
+          "reachable": true,
+          "narrowest_gap_m": 1.15,
+          "required_gap_m": 0.445,
+          "narrowest_xy": [
+            14.319,
+            0.607
+          ],
+          "path_length_m": 14.042,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "PICKUP",
+          "to_wp": "O4",
+          "reachable": true,
+          "narrowest_gap_m": 1.15,
+          "required_gap_m": 0.445,
+          "narrowest_xy": [
+            14.513,
+            0.536
+          ],
+          "path_length_m": 4.149,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O4",
+          "to_wp": "O3",
+          "reachable": true,
+          "narrowest_gap_m": 1.325,
+          "required_gap_m": 0.445,
+          "narrowest_xy": [
+            9.021,
+            1.466
+          ],
+          "path_length_m": 4.012,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O3",
+          "to_wp": "O2",
+          "reachable": true,
+          "narrowest_gap_m": 1.8954,
+          "required_gap_m": 0.445,
+          "narrowest_xy": [
+            5.488,
+            0.942
+          ],
+          "path_length_m": 2.314,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O2",
+          "to_wp": "O1",
+          "reachable": true,
+          "narrowest_gap_m": 1.8923,
+          "required_gap_m": 0.445,
+          "narrowest_xy": [
+            3.505,
+            0.868
+          ],
+          "path_length_m": 2.242,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O1",
+          "to_wp": "DOCK",
+          "reachable": true,
+          "narrowest_gap_m": 1.3626,
+          "required_gap_m": 0.445,
+          "narrowest_xy": [
+            0.593,
+            0.619
+          ],
+          "path_length_m": 2.004,
+          "blocking_threshold": null,
+          "reason": ""
+        }
+      ],
+      "all_reachable": true
+    },
+    "pudu_kettybot": {
+      "robot_id": "pudu_kettybot",
+      "twin_id": "twin_ref_corridor_v1",
+      "twin_version": 1,
+      "legs": [
+        {
+          "from_wp": "DOCK",
+          "to_wp": "PICKUP",
+          "reachable": true,
+          "narrowest_gap_m": 1.15,
+          "required_gap_m": 0.45,
+          "narrowest_xy": [
+            14.319,
+            0.607
+          ],
+          "path_length_m": 14.042,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "PICKUP",
+          "to_wp": "O4",
+          "reachable": true,
+          "narrowest_gap_m": 1.15,
+          "required_gap_m": 0.45,
+          "narrowest_xy": [
+            14.513,
+            0.536
+          ],
+          "path_length_m": 4.125,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O4",
+          "to_wp": "O3",
+          "reachable": true,
+          "narrowest_gap_m": 1.325,
+          "required_gap_m": 0.45,
+          "narrowest_xy": [
+            9.007,
+            1.445
+          ],
+          "path_length_m": 4.012,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O3",
+          "to_wp": "O2",
+          "reachable": true,
+          "narrowest_gap_m": 1.8923,
+          "required_gap_m": 0.45,
+          "narrowest_xy": [
+            5.651,
+            1.009
+          ],
+          "path_length_m": 2.316,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O2",
+          "to_wp": "O1",
+          "reachable": true,
+          "narrowest_gap_m": 1.9011,
+          "required_gap_m": 0.45,
+          "narrowest_xy": [
+            3.548,
+            0.85
+          ],
+          "path_length_m": 2.261,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O1",
+          "to_wp": "DOCK",
+          "reachable": true,
+          "narrowest_gap_m": 1.3659,
+          "required_gap_m": 0.45,
+          "narrowest_xy": [
+            0.588,
+            0.619
+          ],
+          "path_length_m": 2.038,
+          "blocking_threshold": null,
+          "reason": ""
+        }
+      ],
+      "all_reachable": true
+    },
+    "keenon_w3": {
+      "robot_id": "keenon_w3",
+      "twin_id": "twin_ref_corridor_v1",
+      "twin_version": 1,
+      "legs": [
+        {
+          "from_wp": "DOCK",
+          "to_wp": "PICKUP",
+          "reachable": true,
+          "narrowest_gap_m": 1.15,
+          "required_gap_m": 0.459,
+          "narrowest_xy": [
+            14.285,
+            0.664
+          ],
+          "path_length_m": 14.005,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "PICKUP",
+          "to_wp": "O4",
+          "reachable": true,
+          "narrowest_gap_m": 1.15,
+          "required_gap_m": 0.459,
+          "narrowest_xy": [
+            14.515,
+            0.581
+          ],
+          "path_length_m": 4.126,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O4",
+          "to_wp": "O3",
+          "reachable": true,
+          "narrowest_gap_m": 1.325,
+          "required_gap_m": 0.459,
+          "narrowest_xy": [
+            9.027,
+            1.435
+          ],
+          "path_length_m": 4.011,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O3",
+          "to_wp": "O2",
+          "reachable": true,
+          "narrowest_gap_m": 1.8942,
+          "required_gap_m": 0.459,
+          "narrowest_xy": [
+            5.571,
+            0.969
+          ],
+          "path_length_m": 2.308,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O2",
+          "to_wp": "O1",
+          "reachable": true,
+          "narrowest_gap_m": 1.9006,
+          "required_gap_m": 0.459,
+          "narrowest_xy": [
+            3.469,
+            0.887
+          ],
+          "path_length_m": 2.253,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O1",
+          "to_wp": "DOCK",
+          "reachable": true,
+          "narrowest_gap_m": 1.358,
+          "required_gap_m": 0.459,
+          "narrowest_xy": [
+            0.634,
+            0.65
+          ],
+          "path_length_m": 2.093,
+          "blocking_threshold": null,
+          "reason": ""
+        }
+      ],
+      "all_reachable": true
+    },
+    "keenon_dinerbot_t9": {
+      "robot_id": "keenon_dinerbot_t9",
+      "twin_id": "twin_ref_corridor_v1",
+      "twin_version": 1,
+      "legs": [
+        {
+          "from_wp": "DOCK",
+          "to_wp": "PICKUP",
+          "reachable": true,
+          "narrowest_gap_m": 1.15,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            14.215,
+            0.531
+          ],
+          "path_length_m": 14.064,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "PICKUP",
+          "to_wp": "O4",
+          "reachable": true,
+          "narrowest_gap_m": 1.15,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            14.271,
+            0.531
+          ],
+          "path_length_m": 4.182,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O4",
+          "to_wp": "O3",
+          "reachable": true,
+          "narrowest_gap_m": 1.325,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            9.007,
+            1.449
+          ],
+          "path_length_m": 4.012,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O3",
+          "to_wp": "O2",
+          "reachable": true,
+          "narrowest_gap_m": 1.8905,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            5.499,
+            0.939
+          ],
+          "path_length_m": 2.285,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O2",
+          "to_wp": "O1",
+          "reachable": true,
+          "narrowest_gap_m": 1.8896,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            3.478,
+            0.891
+          ],
+          "path_length_m": 2.264,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O1",
+          "to_wp": "DOCK",
+          "reachable": true,
+          "narrowest_gap_m": 1.3624,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            0.651,
+            0.66
+          ],
+          "path_length_m": 2.01,
+          "blocking_threshold": null,
+          "reason": ""
+        }
+      ],
+      "all_reachable": true
+    },
+    "pudu_t300": {
+      "robot_id": "pudu_t300",
+      "twin_id": "twin_ref_corridor_v1",
+      "twin_version": 1,
+      "legs": [
+        {
+          "from_wp": "DOCK",
+          "to_wp": "PICKUP",
+          "reachable": true,
+          "narrowest_gap_m": 1.1516,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            14.234,
+            0.677
+          ],
+          "path_length_m": 13.976,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "PICKUP",
+          "to_wp": "O4",
+          "reachable": true,
+          "narrowest_gap_m": 1.1501,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            14.276,
+            0.584
+          ],
+          "path_length_m": 4.3,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O4",
+          "to_wp": "O3",
+          "reachable": true,
+          "narrowest_gap_m": 1.325,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            9.011,
+            1.428
+          ],
+          "path_length_m": 3.975,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O3",
+          "to_wp": "O2",
+          "reachable": true,
+          "narrowest_gap_m": 1.7917,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            6.826,
+            1.607
+          ],
+          "path_length_m": 2.28,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O2",
+          "to_wp": "O1",
+          "reachable": true,
+          "narrowest_gap_m": 1.8189,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            3.652,
+            0.81
+          ],
+          "path_length_m": 2.271,
+          "blocking_threshold": null,
+          "reason": ""
+        },
+        {
+          "from_wp": "O1",
+          "to_wp": "DOCK",
+          "reachable": true,
+          "narrowest_gap_m": 0.8989,
+          "required_gap_m": 0.5,
+          "narrowest_xy": [
+            0.314,
+            0.347
+          ],
+          "path_length_m": 2.086,
+          "blocking_threshold": null,
+          "reason": ""
+        }
+      ],
+      "all_reachable": true
+    }
+  },
+  "feasibility_by_bound": {
+    "keenon_dinerbot_t8": {
+      "optimistic": {
+        "robot_id": "keenon_dinerbot_t8",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.157,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              14.252,
+              0.677
+            ],
+            "path_length_m": 13.968,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.1504,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              14.331,
+              0.685
+            ],
+            "path_length_m": 4.134,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              9.022,
+              1.469
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.9,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              6.695,
+              1.469
+            ],
+            "path_length_m": 2.284,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8933,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              3.461,
+              0.897
+            ],
+            "path_length_m": 2.28,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3568,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              0.577,
+              0.623
+            ],
+            "path_length_m": 2.064,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "nominal": {
+        "robot_id": "keenon_dinerbot_t8",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.157,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              14.252,
+              0.677
+            ],
+            "path_length_m": 13.968,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.1504,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              14.331,
+              0.685
+            ],
+            "path_length_m": 4.134,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              9.022,
+              1.469
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.9,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              6.695,
+              1.469
+            ],
+            "path_length_m": 2.284,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8933,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              3.461,
+              0.897
+            ],
+            "path_length_m": 2.28,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3568,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              0.577,
+              0.623
+            ],
+            "path_length_m": 2.064,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "conservative": {
+        "robot_id": "keenon_dinerbot_t8",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.157,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              14.252,
+              0.677
+            ],
+            "path_length_m": 13.968,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.1504,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              14.331,
+              0.685
+            ],
+            "path_length_m": 4.134,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              9.022,
+              1.469
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.9,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              6.695,
+              1.469
+            ],
+            "path_length_m": 2.284,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8933,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              3.461,
+              0.897
+            ],
+            "path_length_m": 2.28,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3568,
+            "required_gap_m": 0.384,
+            "narrowest_xy": [
+              0.577,
+              0.623
+            ],
+            "path_length_m": 2.064,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      }
+    },
+    "bear_servi": {
+      "optimistic": {
+        "robot_id": "bear_servi",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              14.319,
+              0.607
+            ],
+            "path_length_m": 14.042,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              14.513,
+              0.536
+            ],
+            "path_length_m": 4.149,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              9.021,
+              1.466
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8954,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              5.488,
+              0.942
+            ],
+            "path_length_m": 2.314,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8923,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              3.505,
+              0.868
+            ],
+            "path_length_m": 2.242,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3626,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              0.593,
+              0.619
+            ],
+            "path_length_m": 2.004,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "nominal": {
+        "robot_id": "bear_servi",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              14.319,
+              0.607
+            ],
+            "path_length_m": 14.042,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              14.513,
+              0.536
+            ],
+            "path_length_m": 4.149,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              9.021,
+              1.466
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8954,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              5.488,
+              0.942
+            ],
+            "path_length_m": 2.314,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8923,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              3.505,
+              0.868
+            ],
+            "path_length_m": 2.242,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3626,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              0.593,
+              0.619
+            ],
+            "path_length_m": 2.004,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "conservative": {
+        "robot_id": "bear_servi",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              14.319,
+              0.607
+            ],
+            "path_length_m": 14.042,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              14.513,
+              0.536
+            ],
+            "path_length_m": 4.149,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              9.021,
+              1.466
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8954,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              5.488,
+              0.942
+            ],
+            "path_length_m": 2.314,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8923,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              3.505,
+              0.868
+            ],
+            "path_length_m": 2.242,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3626,
+            "required_gap_m": 0.445,
+            "narrowest_xy": [
+              0.593,
+              0.619
+            ],
+            "path_length_m": 2.004,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      }
+    },
+    "pudu_kettybot": {
+      "optimistic": {
+        "robot_id": "pudu_kettybot",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              14.319,
+              0.607
+            ],
+            "path_length_m": 14.042,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              14.513,
+              0.536
+            ],
+            "path_length_m": 4.125,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              9.007,
+              1.445
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8923,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              5.651,
+              1.009
+            ],
+            "path_length_m": 2.316,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.9011,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              3.548,
+              0.85
+            ],
+            "path_length_m": 2.261,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3659,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              0.588,
+              0.619
+            ],
+            "path_length_m": 2.038,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "nominal": {
+        "robot_id": "pudu_kettybot",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              14.319,
+              0.607
+            ],
+            "path_length_m": 14.042,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              14.513,
+              0.536
+            ],
+            "path_length_m": 4.125,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              9.007,
+              1.445
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8923,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              5.651,
+              1.009
+            ],
+            "path_length_m": 2.316,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.9011,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              3.548,
+              0.85
+            ],
+            "path_length_m": 2.261,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3659,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              0.588,
+              0.619
+            ],
+            "path_length_m": 2.038,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "conservative": {
+        "robot_id": "pudu_kettybot",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              14.319,
+              0.607
+            ],
+            "path_length_m": 14.042,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              14.513,
+              0.536
+            ],
+            "path_length_m": 4.125,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              9.007,
+              1.445
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8923,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              5.651,
+              1.009
+            ],
+            "path_length_m": 2.316,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.9011,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              3.548,
+              0.85
+            ],
+            "path_length_m": 2.261,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3659,
+            "required_gap_m": 0.45,
+            "narrowest_xy": [
+              0.588,
+              0.619
+            ],
+            "path_length_m": 2.038,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      }
+    },
+    "keenon_w3": {
+      "optimistic": {
+        "robot_id": "keenon_w3",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              14.285,
+              0.664
+            ],
+            "path_length_m": 14.005,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              14.515,
+              0.581
+            ],
+            "path_length_m": 4.126,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              9.027,
+              1.435
+            ],
+            "path_length_m": 4.011,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8942,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              5.571,
+              0.969
+            ],
+            "path_length_m": 2.308,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.9006,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              3.469,
+              0.887
+            ],
+            "path_length_m": 2.253,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.358,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              0.634,
+              0.65
+            ],
+            "path_length_m": 2.093,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "nominal": {
+        "robot_id": "keenon_w3",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              14.285,
+              0.664
+            ],
+            "path_length_m": 14.005,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              14.515,
+              0.581
+            ],
+            "path_length_m": 4.126,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              9.027,
+              1.435
+            ],
+            "path_length_m": 4.011,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8942,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              5.571,
+              0.969
+            ],
+            "path_length_m": 2.308,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.9006,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              3.469,
+              0.887
+            ],
+            "path_length_m": 2.253,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.358,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              0.634,
+              0.65
+            ],
+            "path_length_m": 2.093,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "conservative": {
+        "robot_id": "keenon_w3",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              14.285,
+              0.664
+            ],
+            "path_length_m": 14.005,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              14.515,
+              0.581
+            ],
+            "path_length_m": 4.126,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              9.027,
+              1.435
+            ],
+            "path_length_m": 4.011,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8942,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              5.571,
+              0.969
+            ],
+            "path_length_m": 2.308,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.9006,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              3.469,
+              0.887
+            ],
+            "path_length_m": 2.253,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.358,
+            "required_gap_m": 0.459,
+            "narrowest_xy": [
+              0.634,
+              0.65
+            ],
+            "path_length_m": 2.093,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      }
+    },
+    "keenon_dinerbot_t9": {
+      "optimistic": {
+        "robot_id": "keenon_dinerbot_t9",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.215,
+              0.531
+            ],
+            "path_length_m": 14.064,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.271,
+              0.531
+            ],
+            "path_length_m": 4.182,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              9.007,
+              1.449
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8905,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              5.499,
+              0.939
+            ],
+            "path_length_m": 2.285,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8896,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              3.478,
+              0.891
+            ],
+            "path_length_m": 2.264,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3624,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              0.651,
+              0.66
+            ],
+            "path_length_m": 2.01,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "nominal": {
+        "robot_id": "keenon_dinerbot_t9",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.215,
+              0.531
+            ],
+            "path_length_m": 14.064,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.271,
+              0.531
+            ],
+            "path_length_m": 4.182,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              9.007,
+              1.449
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8905,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              5.499,
+              0.939
+            ],
+            "path_length_m": 2.285,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8896,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              3.478,
+              0.891
+            ],
+            "path_length_m": 2.264,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3624,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              0.651,
+              0.66
+            ],
+            "path_length_m": 2.01,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "conservative": {
+        "robot_id": "keenon_dinerbot_t9",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.215,
+              0.531
+            ],
+            "path_length_m": 14.064,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.15,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.271,
+              0.531
+            ],
+            "path_length_m": 4.182,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              9.007,
+              1.449
+            ],
+            "path_length_m": 4.012,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.8905,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              5.499,
+              0.939
+            ],
+            "path_length_m": 2.285,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8896,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              3.478,
+              0.891
+            ],
+            "path_length_m": 2.264,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 1.3624,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              0.651,
+              0.66
+            ],
+            "path_length_m": 2.01,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      }
+    },
+    "pudu_t300": {
+      "optimistic": {
+        "robot_id": "pudu_t300",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.1516,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.234,
+              0.677
+            ],
+            "path_length_m": 13.976,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.1501,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.276,
+              0.584
+            ],
+            "path_length_m": 4.3,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              9.011,
+              1.428
+            ],
+            "path_length_m": 3.975,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.7917,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              6.826,
+              1.607
+            ],
+            "path_length_m": 2.28,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8189,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              3.652,
+              0.81
+            ],
+            "path_length_m": 2.271,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 0.8989,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              0.314,
+              0.347
+            ],
+            "path_length_m": 2.086,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "nominal": {
+        "robot_id": "pudu_t300",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.1516,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.234,
+              0.677
+            ],
+            "path_length_m": 13.976,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.1501,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.276,
+              0.584
+            ],
+            "path_length_m": 4.3,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              9.011,
+              1.428
+            ],
+            "path_length_m": 3.975,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.7917,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              6.826,
+              1.607
+            ],
+            "path_length_m": 2.28,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8189,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              3.652,
+              0.81
+            ],
+            "path_length_m": 2.271,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 0.8989,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              0.314,
+              0.347
+            ],
+            "path_length_m": 2.086,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      },
+      "conservative": {
+        "robot_id": "pudu_t300",
+        "twin_id": "twin_ref_corridor_v1",
+        "twin_version": 1,
+        "legs": [
+          {
+            "from_wp": "DOCK",
+            "to_wp": "PICKUP",
+            "reachable": true,
+            "narrowest_gap_m": 1.1516,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.234,
+              0.677
+            ],
+            "path_length_m": 13.976,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "PICKUP",
+            "to_wp": "O4",
+            "reachable": true,
+            "narrowest_gap_m": 1.1501,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              14.276,
+              0.584
+            ],
+            "path_length_m": 4.3,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O4",
+            "to_wp": "O3",
+            "reachable": true,
+            "narrowest_gap_m": 1.325,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              9.011,
+              1.428
+            ],
+            "path_length_m": 3.975,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O3",
+            "to_wp": "O2",
+            "reachable": true,
+            "narrowest_gap_m": 1.7917,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              6.826,
+              1.607
+            ],
+            "path_length_m": 2.28,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O2",
+            "to_wp": "O1",
+            "reachable": true,
+            "narrowest_gap_m": 1.8189,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              3.652,
+              0.81
+            ],
+            "path_length_m": 2.271,
+            "blocking_threshold": null,
+            "reason": ""
+          },
+          {
+            "from_wp": "O1",
+            "to_wp": "DOCK",
+            "reachable": true,
+            "narrowest_gap_m": 0.8989,
+            "required_gap_m": 0.5,
+            "narrowest_xy": [
+              0.314,
+              0.347
+            ],
+            "path_length_m": 2.086,
+            "blocking_threshold": null,
+            "reason": ""
+          }
+        ],
+        "all_reachable": true
+      }
+    }
+  },
+  "batches": [
+    "sb_b2182b67d2f7",
+    "sb_27f3f97fa2d1",
+    "sb_058d9c7c1975",
+    "sb_7ed92fb4bc85",
+    "sb_cf31a2438cab",
+    "sb_8f302f31b557",
+    "sb_7f700eda8eb6",
+    "sb_d37139145d7e",
+    "sb_60f9b75a199d",
+    "sb_004759d24ecf",
+    "sb_4006b0ed5dee",
+    "sb_c0ff128b4956",
+    "sb_6815bdadb98b",
+    "sb_3a7e89cd5e0d",
+    "sb_569ad7e85c40",
+    "sb_03dd3900cce9",
+    "sb_cb3f2f090ffc",
+    "sb_faa467622c63",
+    "sb_ec39f1999209",
+    "sb_8a25748cc473",
+    "sb_65a828a0d2c4",
+    "sb_284c214b6e25",
+    "sb_d8b3b4d3a3c5",
+    "sb_c1fae27bf0a8",
+    "sb_fa5d213d320f",
+    "sb_8eaa6a7a07c2",
+    "sb_e9784dfbe6b2",
+    "sb_ed15fc03efe4",
+    "sb_908941eab776",
+    "sb_cbe53288c8ff",
+    "sb_91db9c44274c",
+    "sb_5fe24c869732",
+    "sb_3f4e69595532",
+    "sb_8f90c5b1978c",
+    "sb_579fe4285a5a",
+    "sb_40938549beb6",
+    "sb_b3e9b3c5173e",
+    "sb_c64b9c81df4e",
+    "sb_1ff06d056f2c",
+    "sb_c55dbd32c0f7",
+    "sb_323ea21b2ba7",
+    "sb_4785947f1f89",
+    "sb_f519c9bab8eb",
+    "sb_9c3fcfc771b1",
+    "sb_74398a8f2588",
+    "sb_d52a206e77b3",
+    "sb_0806d0cb5c4c",
+    "sb_9eac456452cf",
+    "sb_0a9e7b27f04c",
+    "sb_603de7481be1",
+    "sb_c96226b65141",
+    "sb_72e2536076f9",
+    "sb_6ac29fd4afbf",
+    "sb_8249de06ad1f"
+  ],
+  "batch_index": {
+    "sb_b2182b67d2f7": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "normal",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.11810000000000001,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 66.4,
+        "near_miss_per_mission": 3.8,
+        "stops_per_mission": 5.075,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_27f3f97fa2d1": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "normal",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.11810000000000001,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 66.4,
+        "near_miss_per_mission": 3.8,
+        "stops_per_mission": 5.075,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_058d9c7c1975": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "quiet",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.113,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 59.05,
+        "near_miss_per_mission": 1.25,
+        "stops_per_mission": 1.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_7ed92fb4bc85": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "quiet",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.113,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 59.05,
+        "near_miss_per_mission": 1.25,
+        "stops_per_mission": 1.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_cf31a2438cab": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "quiet",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.113,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 59.05,
+        "near_miss_per_mission": 1.25,
+        "stops_per_mission": 1.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_8f302f31b557": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "peak",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10735,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 96.9,
+        "near_miss_per_mission": 9.7,
+        "stops_per_mission": 13.675,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 2
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_7f700eda8eb6": {
+      "robot_id": "bear_servi",
+      "density": "quiet",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10944999999999999,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 57.1,
+        "near_miss_per_mission": 1.05,
+        "stops_per_mission": 1.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_d37139145d7e": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "normal",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.11810000000000001,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 66.4,
+        "near_miss_per_mission": 3.8,
+        "stops_per_mission": 5.075,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_60f9b75a199d": {
+      "robot_id": "bear_servi",
+      "density": "quiet",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10944999999999999,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 57.1,
+        "near_miss_per_mission": 1.05,
+        "stops_per_mission": 1.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_004759d24ecf": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "peak",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10735,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 96.9,
+        "near_miss_per_mission": 9.7,
+        "stops_per_mission": 13.675,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 2
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_4006b0ed5dee": {
+      "robot_id": "bear_servi",
+      "density": "quiet",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10944999999999999,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 57.1,
+        "near_miss_per_mission": 1.05,
+        "stops_per_mission": 1.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_c0ff128b4956": {
+      "robot_id": "bear_servi",
+      "density": "normal",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.95,
+        "min_gap_m": 0.10944999999999999,
+        "ci95": [
+          0.834958291820748,
+          0.9861796228538989
+        ],
+        "median_mission_s": 66.35,
+        "near_miss_per_mission": 3.45,
+        "stops_per_mission": 5.0,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 2
+        },
+        "n_success": 38,
+        "n_episodes": 40
+      }
+    },
+    "sb_6815bdadb98b": {
+      "robot_id": "keenon_dinerbot_t8",
+      "density": "peak",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10735,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 96.9,
+        "near_miss_per_mission": 9.7,
+        "stops_per_mission": 13.675,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 2
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_3a7e89cd5e0d": {
+      "robot_id": "bear_servi",
+      "density": "normal",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.95,
+        "min_gap_m": 0.10944999999999999,
+        "ci95": [
+          0.834958291820748,
+          0.9861796228538989
+        ],
+        "median_mission_s": 66.35,
+        "near_miss_per_mission": 3.45,
+        "stops_per_mission": 5.0,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 2
+        },
+        "n_success": 38,
+        "n_episodes": 40
+      }
+    },
+    "sb_569ad7e85c40": {
+      "robot_id": "pudu_kettybot",
+      "density": "quiet",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10655,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 56.650000000000006,
+        "near_miss_per_mission": 1.1,
+        "stops_per_mission": 1.725,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_03dd3900cce9": {
+      "robot_id": "bear_servi",
+      "density": "normal",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.95,
+        "min_gap_m": 0.10944999999999999,
+        "ci95": [
+          0.834958291820748,
+          0.9861796228538989
+        ],
+        "median_mission_s": 66.35,
+        "near_miss_per_mission": 3.45,
+        "stops_per_mission": 5.0,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 2
+        },
+        "n_success": 38,
+        "n_episodes": 40
+      }
+    },
+    "sb_cb3f2f090ffc": {
+      "robot_id": "pudu_kettybot",
+      "density": "quiet",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10655,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 56.650000000000006,
+        "near_miss_per_mission": 1.1,
+        "stops_per_mission": 1.725,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_faa467622c63": {
+      "robot_id": "bear_servi",
+      "density": "peak",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10414999999999999,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 103.8,
+        "near_miss_per_mission": 9.375,
+        "stops_per_mission": 12.35,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 2
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_ec39f1999209": {
+      "robot_id": "pudu_kettybot",
+      "density": "quiet",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10655,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 56.650000000000006,
+        "near_miss_per_mission": 1.1,
+        "stops_per_mission": 1.725,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_8a25748cc473": {
+      "robot_id": "bear_servi",
+      "density": "peak",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10414999999999999,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 103.8,
+        "near_miss_per_mission": 9.375,
+        "stops_per_mission": 12.35,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 2
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_65a828a0d2c4": {
+      "robot_id": "bear_servi",
+      "density": "peak",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10414999999999999,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 103.8,
+        "near_miss_per_mission": 9.375,
+        "stops_per_mission": 12.35,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 2
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_284c214b6e25": {
+      "robot_id": "pudu_kettybot",
+      "density": "normal",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10655,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 67.6,
+        "near_miss_per_mission": 3.45,
+        "stops_per_mission": 4.925,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_d8b3b4d3a3c5": {
+      "robot_id": "pudu_kettybot",
+      "density": "normal",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10655,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 67.6,
+        "near_miss_per_mission": 3.45,
+        "stops_per_mission": 4.925,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_c1fae27bf0a8": {
+      "robot_id": "pudu_kettybot",
+      "density": "normal",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.10655,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 67.6,
+        "near_miss_per_mission": 3.45,
+        "stops_per_mission": 4.925,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_fa5d213d320f": {
+      "robot_id": "pudu_kettybot",
+      "density": "peak",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.9,
+        "min_gap_m": 0.1052,
+        "ci95": [
+          0.7694792561952611,
+          0.9604211124044252
+        ],
+        "median_mission_s": 95.8,
+        "near_miss_per_mission": 9.5,
+        "stops_per_mission": 11.975,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 3
+        },
+        "n_success": 36,
+        "n_episodes": 40
+      }
+    },
+    "sb_8eaa6a7a07c2": {
+      "robot_id": "keenon_w3",
+      "density": "quiet",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10785,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 67.5,
+        "near_miss_per_mission": 1.65,
+        "stops_per_mission": 2.425,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_e9784dfbe6b2": {
+      "robot_id": "pudu_kettybot",
+      "density": "peak",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.9,
+        "min_gap_m": 0.1052,
+        "ci95": [
+          0.7694792561952611,
+          0.9604211124044252
+        ],
+        "median_mission_s": 95.8,
+        "near_miss_per_mission": 9.5,
+        "stops_per_mission": 11.975,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 3
+        },
+        "n_success": 36,
+        "n_episodes": 40
+      }
+    },
+    "sb_ed15fc03efe4": {
+      "robot_id": "keenon_w3",
+      "density": "quiet",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10785,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 67.5,
+        "near_miss_per_mission": 1.65,
+        "stops_per_mission": 2.425,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_908941eab776": {
+      "robot_id": "pudu_kettybot",
+      "density": "peak",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.9,
+        "min_gap_m": 0.1052,
+        "ci95": [
+          0.7694792561952611,
+          0.9604211124044252
+        ],
+        "median_mission_s": 95.8,
+        "near_miss_per_mission": 9.5,
+        "stops_per_mission": 11.975,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 3
+        },
+        "n_success": 36,
+        "n_episodes": 40
+      }
+    },
+    "sb_cbe53288c8ff": {
+      "robot_id": "keenon_w3",
+      "density": "quiet",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10785,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 67.5,
+        "near_miss_per_mission": 1.65,
+        "stops_per_mission": 2.425,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_91db9c44274c": {
+      "robot_id": "keenon_w3",
+      "density": "normal",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10869999999999999,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 79.4,
+        "near_miss_per_mission": 4.7,
+        "stops_per_mission": 6.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_5fe24c869732": {
+      "robot_id": "keenon_w3",
+      "density": "normal",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10869999999999999,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 79.4,
+        "near_miss_per_mission": 4.7,
+        "stops_per_mission": 6.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_3f4e69595532": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "quiet",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.11805,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 60.8,
+        "near_miss_per_mission": 1.325,
+        "stops_per_mission": 2.125,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_8f90c5b1978c": {
+      "robot_id": "keenon_w3",
+      "density": "normal",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10869999999999999,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 79.4,
+        "near_miss_per_mission": 4.7,
+        "stops_per_mission": 6.85,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_579fe4285a5a": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "quiet",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.11805,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 60.8,
+        "near_miss_per_mission": 1.325,
+        "stops_per_mission": 2.125,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_40938549beb6": {
+      "robot_id": "keenon_w3",
+      "density": "peak",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10915,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 112.25,
+        "near_miss_per_mission": 11.825,
+        "stops_per_mission": 15.2,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_b3e9b3c5173e": {
+      "robot_id": "keenon_w3",
+      "density": "peak",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10915,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 112.25,
+        "near_miss_per_mission": 11.825,
+        "stops_per_mission": 15.2,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_c64b9c81df4e": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "normal",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.95,
+        "min_gap_m": 0.1185,
+        "ci95": [
+          0.834958291820748,
+          0.9861796228538989
+        ],
+        "median_mission_s": 74.8,
+        "near_miss_per_mission": 4.225,
+        "stops_per_mission": 5.925,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 2
+        },
+        "n_success": 38,
+        "n_episodes": 40
+      }
+    },
+    "sb_1ff06d056f2c": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "normal",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.95,
+        "min_gap_m": 0.1185,
+        "ci95": [
+          0.834958291820748,
+          0.9861796228538989
+        ],
+        "median_mission_s": 74.8,
+        "near_miss_per_mission": 4.225,
+        "stops_per_mission": 5.925,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 2
+        },
+        "n_success": 38,
+        "n_episodes": 40
+      }
+    },
+    "sb_c55dbd32c0f7": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "quiet",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.11805,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 60.8,
+        "near_miss_per_mission": 1.325,
+        "stops_per_mission": 2.125,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_323ea21b2ba7": {
+      "robot_id": "keenon_w3",
+      "density": "peak",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.10915,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 112.25,
+        "near_miss_per_mission": 11.825,
+        "stops_per_mission": 15.2,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_4785947f1f89": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "normal",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.95,
+        "min_gap_m": 0.1185,
+        "ci95": [
+          0.834958291820748,
+          0.9861796228538989
+        ],
+        "median_mission_s": 74.8,
+        "near_miss_per_mission": 4.225,
+        "stops_per_mission": 5.925,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 2
+        },
+        "n_success": 38,
+        "n_episodes": 40
+      }
+    },
+    "sb_f519c9bab8eb": {
+      "robot_id": "pudu_t300",
+      "density": "quiet",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.03875,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 61.2,
+        "near_miss_per_mission": 1.225,
+        "stops_per_mission": 2.25,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_9c3fcfc771b1": {
+      "robot_id": "pudu_t300",
+      "density": "quiet",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.03875,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 61.2,
+        "near_miss_per_mission": 1.225,
+        "stops_per_mission": 2.25,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_74398a8f2588": {
+      "robot_id": "pudu_t300",
+      "density": "quiet",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 1.0,
+        "min_gap_m": 0.03875,
+        "ci95": [
+          0.9123754607496077,
+          1.0
+        ],
+        "median_mission_s": 61.2,
+        "near_miss_per_mission": 1.225,
+        "stops_per_mission": 2.25,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 0
+        },
+        "n_success": 40,
+        "n_episodes": 40
+      }
+    },
+    "sb_d52a206e77b3": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "peak",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.11574999999999999,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 110.5,
+        "near_miss_per_mission": 11.375,
+        "stops_per_mission": 15.975,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 2,
+          "collision": 1
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_0806d0cb5c4c": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "peak",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.11574999999999999,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 110.5,
+        "near_miss_per_mission": 11.375,
+        "stops_per_mission": 15.975,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 2,
+          "collision": 1
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_9eac456452cf": {
+      "robot_id": "keenon_dinerbot_t9",
+      "density": "peak",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.11574999999999999,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 110.5,
+        "near_miss_per_mission": 11.375,
+        "stops_per_mission": 15.975,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 2,
+          "collision": 1
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_0a9e7b27f04c": {
+      "robot_id": "pudu_t300",
+      "density": "normal",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.04865,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 75.1,
+        "near_miss_per_mission": 4.025,
+        "stops_per_mission": 5.8,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_603de7481be1": {
+      "robot_id": "pudu_t300",
+      "density": "normal",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.04865,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 75.1,
+        "near_miss_per_mission": 4.025,
+        "stops_per_mission": 5.8,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_c96226b65141": {
+      "robot_id": "pudu_t300",
+      "density": "normal",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.925,
+        "min_gap_m": 0.04865,
+        "ci95": [
+          0.8013546984090248,
+          0.9741644432281419
+        ],
+        "median_mission_s": 75.1,
+        "near_miss_per_mission": 4.025,
+        "stops_per_mission": 5.8,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 0,
+          "collision": 3
+        },
+        "n_success": 37,
+        "n_episodes": 40
+      }
+    },
+    "sb_72e2536076f9": {
+      "robot_id": "pudu_t300",
+      "density": "peak",
+      "bound": "optimistic",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.9,
+        "min_gap_m": 0.051500000000000004,
+        "ci95": [
+          0.7694792561952611,
+          0.9604211124044252
+        ],
+        "median_mission_s": 112.65,
+        "near_miss_per_mission": 10.775,
+        "stops_per_mission": 14.7,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 3
+        },
+        "n_success": 36,
+        "n_episodes": 40
+      }
+    },
+    "sb_6ac29fd4afbf": {
+      "robot_id": "pudu_t300",
+      "density": "peak",
+      "bound": "nominal",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.9,
+        "min_gap_m": 0.051500000000000004,
+        "ci95": [
+          0.7694792561952611,
+          0.9604211124044252
+        ],
+        "median_mission_s": 112.65,
+        "near_miss_per_mission": 10.775,
+        "stops_per_mission": 14.7,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 3
+        },
+        "n_success": 36,
+        "n_episodes": 40
+      }
+    },
+    "sb_8249de06ad1f": {
+      "robot_id": "pudu_t300",
+      "density": "peak",
+      "bound": "conservative",
+      "n_episodes": 40,
+      "results": {
+        "success_rate": 0.9,
+        "min_gap_m": 0.051500000000000004,
+        "ci95": [
+          0.7694792561952611,
+          0.9604211124044252
+        ],
+        "median_mission_s": 112.65,
+        "near_miss_per_mission": 10.775,
+        "stops_per_mission": 14.7,
+        "fail_reasons": {
+          "no_path_static": 0,
+          "blocked_timeout": 1,
+          "collision": 3
+        },
+        "n_success": 36,
+        "n_episodes": 40
+      }
+    }
+  },
+  "skipped_batches": [],
+  "investigation_id": null,
+  "investigation_ids": {},
+  "investigations": {},
+  "optimizer": {},
+  "optimizer_hints": {},
+  "verdicts": [
+    {
+      "robot_id": "keenon_dinerbot_t8",
+      "label": "Cleared",
+      "main_reason": "meets every rule as-is",
+      "as_is": [
+        {
+          "rule": "every task leg feasible on the conservative geometry bound",
+          "passed": true,
+          "value": "6/6 legs",
+          "threshold": null,
+          "fact_ids": [
+            "f_027",
+            "f_028",
+            "f_029",
+            "f_030",
+            "f_031",
+            "f_036"
+          ]
+        },
+        {
+          "rule": "no unresolved flagged_manual thresholds on the route",
+          "passed": true,
+          "value": "none",
+          "threshold": null,
+          "fact_ids": []
+        },
+        {
+          "rule": "simulated success at normal traffic (conservative bound) >= 0.90",
+          "passed": true,
+          "value": 0.925,
+          "threshold": 0.9,
+          "fact_ids": [
+            "f_068"
+          ]
+        }
+      ],
+      "with_changes": [],
+      "required_changes": [],
+      "config": {
+        "success_min": 0.9,
+        "density": "normal",
+        "bound": "conservative"
+      }
+    },
+    {
+      "robot_id": "bear_servi",
+      "label": "Cleared",
+      "main_reason": "meets every rule as-is",
+      "as_is": [
+        {
+          "rule": "every task leg feasible on the conservative geometry bound",
+          "passed": true,
+          "value": "6/6 legs",
+          "threshold": null,
+          "fact_ids": [
+            "f_116",
+            "f_117",
+            "f_118",
+            "f_119",
+            "f_120",
+            "f_121"
+          ]
+        },
+        {
+          "rule": "no unresolved flagged_manual thresholds on the route",
+          "passed": true,
+          "value": "none",
+          "threshold": null,
+          "fact_ids": []
+        },
+        {
+          "rule": "simulated success at normal traffic (conservative bound) >= 0.90",
+          "passed": true,
+          "value": 0.95,
+          "threshold": 0.9,
+          "fact_ids": [
+            "f_157"
+          ]
+        }
+      ],
+      "with_changes": [],
+      "required_changes": [],
+      "config": {
+        "success_min": 0.9,
+        "density": "normal",
+        "bound": "conservative"
+      }
+    },
+    {
+      "robot_id": "pudu_kettybot",
+      "label": "Cleared",
+      "main_reason": "meets every rule as-is",
+      "as_is": [
+        {
+          "rule": "every task leg feasible on the conservative geometry bound",
+          "passed": true,
+          "value": "6/6 legs",
+          "threshold": null,
+          "fact_ids": [
+            "f_207",
+            "f_208",
+            "f_209",
+            "f_210",
+            "f_211",
+            "f_212"
+          ]
+        },
+        {
+          "rule": "no unresolved flagged_manual thresholds on the route",
+          "passed": true,
+          "value": "none",
+          "threshold": null,
+          "fact_ids": []
+        },
+        {
+          "rule": "simulated success at normal traffic (conservative bound) >= 0.90",
+          "passed": true,
+          "value": 0.925,
+          "threshold": 0.9,
+          "fact_ids": [
+            "f_248"
+          ]
+        }
+      ],
+      "with_changes": [],
+      "required_changes": [],
+      "config": {
+        "success_min": 0.9,
+        "density": "normal",
+        "bound": "conservative"
+      }
+    },
+    {
+      "robot_id": "keenon_w3",
+      "label": "Cleared",
+      "main_reason": "meets every rule as-is",
+      "as_is": [
+        {
+          "rule": "every task leg feasible on the conservative geometry bound",
+          "passed": true,
+          "value": "6/6 legs",
+          "threshold": null,
+          "fact_ids": [
+            "f_297",
+            "f_298",
+            "f_299",
+            "f_300",
+            "f_301",
+            "f_302"
+          ]
+        },
+        {
+          "rule": "no unresolved flagged_manual thresholds on the route",
+          "passed": true,
+          "value": "none",
+          "threshold": null,
+          "fact_ids": []
+        },
+        {
+          "rule": "simulated success at normal traffic (conservative bound) >= 0.90",
+          "passed": true,
+          "value": 1.0,
+          "threshold": 0.9,
+          "fact_ids": [
+            "f_338"
+          ]
+        }
+      ],
+      "with_changes": [],
+      "required_changes": [],
+      "config": {
+        "success_min": 0.9,
+        "density": "normal",
+        "bound": "conservative"
+      }
+    },
+    {
+      "robot_id": "keenon_dinerbot_t9",
+      "label": "Cleared",
+      "main_reason": "meets every rule as-is",
+      "as_is": [
+        {
+          "rule": "every task leg feasible on the conservative geometry bound",
+          "passed": true,
+          "value": "6/6 legs",
+          "threshold": null,
+          "fact_ids": [
+            "f_384",
+            "f_385",
+            "f_386",
+            "f_387",
+            "f_388",
+            "f_389"
+          ]
+        },
+        {
+          "rule": "no unresolved flagged_manual thresholds on the route",
+          "passed": true,
+          "value": "none",
+          "threshold": null,
+          "fact_ids": []
+        },
+        {
+          "rule": "simulated success at normal traffic (conservative bound) >= 0.90",
+          "passed": true,
+          "value": 0.95,
+          "threshold": 0.9,
+          "fact_ids": [
+            "f_425"
+          ]
+        }
+      ],
+      "with_changes": [],
+      "required_changes": [],
+      "config": {
+        "success_min": 0.9,
+        "density": "normal",
+        "bound": "conservative"
+      }
+    },
+    {
+      "robot_id": "pudu_t300",
+      "label": "Cleared",
+      "main_reason": "meets every rule as-is",
+      "as_is": [
+        {
+          "rule": "every task leg feasible on the conservative geometry bound",
+          "passed": true,
+          "value": "6/6 legs",
+          "threshold": null,
+          "fact_ids": [
+            "f_474",
+            "f_475",
+            "f_476",
+            "f_477",
+            "f_478",
+            "f_499"
+          ]
+        },
+        {
+          "rule": "no unresolved flagged_manual thresholds on the route",
+          "passed": true,
+          "value": "none",
+          "threshold": null,
+          "fact_ids": []
+        },
+        {
+          "rule": "simulated success at normal traffic (conservative bound) >= 0.90",
+          "passed": true,
+          "value": 0.925,
+          "threshold": 0.9,
+          "fact_ids": [
+            "f_515"
+          ]
+        }
+      ],
+      "with_changes": [],
+      "required_changes": [],
+      "config": {
+        "success_min": 0.9,
+        "density": "normal",
+        "bound": "conservative"
+      }
+    }
+  ],
+  "confirmation_batches": {},
+  "roi": {},
+  "citations": [],
+  "tool_calls": [
+    {
+      "caller": "super",
+      "tool": "list_candidates",
+      "args": {},
+      "result": {},
+      "t": 1793168681.896
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168693.631
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168696.769
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168699.825
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "bear_servi",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168703.295
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "bear_servi",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168706.5
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "bear_servi",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168709.759
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168713.262
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168716.612
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168719.887
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_w3",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168723.189
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_w3",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168726.368
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_w3",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168729.666
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168732.898
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168735.972
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168738.95
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "pudu_t300",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168742.569
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "pudu_t300",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168745.994
+    },
+    {
+      "caller": "code",
+      "tool": "run_feasibility",
+      "args": {
+        "robot_id": "pudu_t300",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true
+      },
+      "t": 1793168749.339
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "normal",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_b2182b67d2f7"
+      },
+      "t": 1793168822.89
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "normal",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_27f3f97fa2d1"
+      },
+      "t": 1793168823.843
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "quiet",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_058d9c7c1975"
+      },
+      "t": 1793168826.163
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "quiet",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_7ed92fb4bc85"
+      },
+      "t": 1793168826.292
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "quiet",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_cf31a2438cab"
+      },
+      "t": 1793168828.571
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "peak",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_8f302f31b557"
+      },
+      "t": 1793168842.21
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "quiet",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_7f700eda8eb6"
+      },
+      "t": 1793168842.334
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "normal",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_d37139145d7e"
+      },
+      "t": 1793168842.463
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "quiet",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_60f9b75a199d"
+      },
+      "t": 1793168846.167
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "peak",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_004759d24ecf"
+      },
+      "t": 1793168856.207
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "quiet",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_4006b0ed5dee"
+      },
+      "t": 1793168879.392
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "normal",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_c0ff128b4956"
+      },
+      "t": 1793168881.09
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t8",
+        "density": "peak",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_6815bdadb98b"
+      },
+      "t": 1793168881.523
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "normal",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_3a7e89cd5e0d"
+      },
+      "t": 1793168888.02
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "quiet",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_569ad7e85c40"
+      },
+      "t": 1793168893.638
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "normal",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_03dd3900cce9"
+      },
+      "t": 1793168898.818
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "quiet",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_cb3f2f090ffc"
+      },
+      "t": 1793168909.301
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "peak",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_faa467622c63"
+      },
+      "t": 1793168918.21
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "quiet",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_ec39f1999209"
+      },
+      "t": 1793168925.6
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "peak",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_8a25748cc473"
+      },
+      "t": 1793168928.566
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "bear_servi",
+        "density": "peak",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_65a828a0d2c4"
+      },
+      "t": 1793168931.21
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "normal",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_284c214b6e25"
+      },
+      "t": 1793168932.688
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "normal",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_d8b3b4d3a3c5"
+      },
+      "t": 1793168933.419
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "normal",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_c1fae27bf0a8"
+      },
+      "t": 1793168938.437
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "peak",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_fa5d213d320f"
+      },
+      "t": 1793168956.138
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "quiet",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_8eaa6a7a07c2"
+      },
+      "t": 1793168957.541
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "peak",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_e9784dfbe6b2"
+      },
+      "t": 1793168959.299
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "quiet",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_ed15fc03efe4"
+      },
+      "t": 1793168973.17
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_kettybot",
+        "density": "peak",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_908941eab776"
+      },
+      "t": 1793168974.73
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "quiet",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_cbe53288c8ff"
+      },
+      "t": 1793168976.958
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "normal",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_91db9c44274c"
+      },
+      "t": 1793168977.865
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "normal",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_5fe24c869732"
+      },
+      "t": 1793168991.806
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "quiet",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_3f4e69595532"
+      },
+      "t": 1793169002.361
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "normal",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_8f90c5b1978c"
+      },
+      "t": 1793169004.472
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "quiet",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_579fe4285a5a"
+      },
+      "t": 1793169018.223
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "peak",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_40938549beb6"
+      },
+      "t": 1793169030.299
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "peak",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_b3e9b3c5173e"
+      },
+      "t": 1793169031.338
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "normal",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_c64b9c81df4e"
+      },
+      "t": 1793169037.551
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "normal",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_1ff06d056f2c"
+      },
+      "t": 1793169037.603
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "quiet",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_c55dbd32c0f7"
+      },
+      "t": 1793169038.304
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_w3",
+        "density": "peak",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_323ea21b2ba7"
+      },
+      "t": 1793169048.065
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "normal",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_4785947f1f89"
+      },
+      "t": 1793169049.866
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "quiet",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_f519c9bab8eb"
+      },
+      "t": 1793169072.519
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "quiet",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_9c3fcfc771b1"
+      },
+      "t": 1793169088.503
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "quiet",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_74398a8f2588"
+      },
+      "t": 1793169089.407
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "peak",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_d52a206e77b3"
+      },
+      "t": 1793169094.305
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "peak",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_0806d0cb5c4c"
+      },
+      "t": 1793169094.933
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "keenon_dinerbot_t9",
+        "density": "peak",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_9eac456452cf"
+      },
+      "t": 1793169095.716
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "normal",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_0a9e7b27f04c"
+      },
+      "t": 1793169100.787
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "normal",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_603de7481be1"
+      },
+      "t": 1793169101.743
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "normal",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_c96226b65141"
+      },
+      "t": 1793169105.431
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "peak",
+        "bound": "optimistic"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_72e2536076f9"
+      },
+      "t": 1793169132.144
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "peak",
+        "bound": "nominal"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_6ac29fd4afbf"
+      },
+      "t": 1793169135.358
+    },
+    {
+      "caller": "code",
+      "tool": "run_batch",
+      "args": {
+        "robot_id": "pudu_t300",
+        "density": "peak",
+        "bound": "conservative"
+      },
+      "result": {
+        "ok": true,
+        "batch_id": "sb_8249de06ad1f"
+      },
+      "t": 1793169153.973
+    }
+  ],
+  "report": {
+    "md_key": "analyses/an_ref_corridor_01/report.md",
+    "facts_key": "analyses/an_ref_corridor_01/facts.json",
+    "citations_key": "analyses/an_ref_corridor_01/citations.json",
+    "factcheck": {
+      "ok": true,
+      "errors": []
+    }
+  },
+  "sim_source": "jobs.sim.api",
+  "route_gaps": [
+    {
+      "from": "DOCK",
+      "to": "PICKUP",
+      "gap_m": 1.15
+    },
+    {
+      "from": "PICKUP",
+      "to": "O4",
+      "gap_m": 1.15
+    },
+    {
+      "from": "O4",
+      "to": "O3",
+      "gap_m": 1.35
+    },
+    {
+      "from": "O3",
+      "to": "O2",
+      "gap_m": 1.5
+    },
+    {
+      "from": "O2",
+      "to": "O1",
+      "gap_m": 1.5
+    },
+    {
+      "from": "O1",
+      "to": "DOCK",
+      "gap_m": 1.45
+    }
+  ],
+  "episodes_per_batch": 40,
+  "finished_at": 1793169213.6029055,
+  "replay_batches": {
+    "keenon_dinerbot_t8": "sb_d37139145d7e",
+    "bear_servi": "sb_c0ff128b4956",
+    "pudu_kettybot": "sb_d8b3b4d3a3c5",
+    "keenon_w3": "sb_5fe24c869732",
+    "keenon_dinerbot_t9": "sb_c64b9c81df4e",
+    "pudu_t300": "sb_603de7481be1"
+  }
+}

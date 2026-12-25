@@ -1,0 +1,1000 @@
+{
+  "investigation_id": "inv_af72142b9b",
+  "analysis_id": "an_ref_storeroom_01",
+  "model_id": "nvidia/Nemotron-3.5-Super-VL",
+  "mode": "live",
+  "steps": [
+    {
+      "i": 1,
+      "thought": "I'll start by observing the robot's performance across its batches and identifying the pinch points.",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_32365863145e"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir250",
+        "batches": [
+          {
+            "batch_id": "sb_32365863145e",
+            "density": "quiet",
+            "bound": "optimistic",
+            "success_rate": {
+              "value": 0.9,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_001"
+            },
+            "ci95_low": {
+              "value": 0.7695,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_002"
+            },
+            "ci95_high": {
+              "value": 0.9604,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_003"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_iaf721_004"
+            },
+            "median_mission_s": {
+              "value": 123.8,
+              "unit": "s",
+              "fact_id": "f_iaf721_005"
+            },
+            "min_gap_m": {
+              "value": 0.0225,
+              "unit": "m",
+              "fact_id": "f_iaf721_006"
+            },
+            "near_miss_per_mission": {
+              "value": 0.575,
+              "unit": "per mission",
+              "fact_id": "f_iaf721_007"
+            },
+            "stops_per_mission": {
+              "value": 0.875,
+              "unit": "per mission",
+              "fact_id": "f_iaf721_008"
+            },
+            "fail_reasons": {
+              "no_path_static": {
+                "value": 4,
+                "unit": "episodes",
+                "fact_id": "f_iaf721_009"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_iaf721_001",
+        "f_iaf721_002",
+        "f_iaf721_003",
+        "f_iaf721_004",
+        "f_iaf721_005",
+        "f_iaf721_006",
+        "f_iaf721_007",
+        "f_iaf721_008",
+        "f_iaf721_009"
+      ]
+    },
+    {
+      "i": 2,
+      "thought": "",
+      "tool": "get_bottlenecks",
+      "args": {
+        "top_k": 10
+      },
+      "result_summary": {
+        "ok": true,
+        "bottlenecks": [
+          {
+            "rank": 1,
+            "xy": [
+              3.338,
+              1.688
+            ],
+            "share_of_total": {
+              "value": 0.1622,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_010"
+            },
+            "nearby_object_ids": [
+              "PALLET1",
+              "SHELF_A"
+            ],
+            "nearby_zone_ids": [
+              "staging",
+              "aisles"
+            ],
+            "examined": false
+          },
+          {
+            "rank": 2,
+            "xy": [
+              1.688,
+              3.238
+            ],
+            "share_of_total": {
+              "value": 0.1288,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_011"
+            },
+            "nearby_object_ids": [
+              "SHELF_A",
+              "SHELF_B"
+            ],
+            "nearby_zone_ids": [
+              "aisles",
+              "staging"
+            ],
+            "examined": false
+          },
+          {
+            "rank": 3,
+            "xy": [
+              0.763,
+              0.963
+            ],
+            "share_of_total": {
+              "value": 0.1263,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_012"
+            },
+            "nearby_object_ids": [
+              "DOCKSTN"
+            ],
+            "nearby_zone_ids": [
+              "door",
+              "staging"
+            ],
+            "examined": false
+          },
+          {
+            "rank": 4,
+            "xy": [
+              8.588,
+              3.588
+            ],
+            "share_of_total": {
+              "value": 0.0769,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_013"
+            },
+            "nearby_object_ids": [
+              "SHELF_B",
+              "SHELF_A"
+            ],
+            "nearby_zone_ids": [
+              "aisles"
+            ],
+            "examined": false
+          },
+          {
+            "rank": 5,
+            "xy": [
+              2.213,
+              0.963
+            ],
+            "share_of_total": {
+              "value": 0.0753,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_014"
+            },
+            "nearby_object_ids": [
+              "PALLET1",
+              "SHELF_A"
+            ],
+            "nearby_zone_ids": [
+              "staging",
+              "door"
+            ],
+            "examined": false
+          },
+          {
+            "rank": 6,
+            "xy": [
+              5.188,
+              3.288
+            ],
+            "share_of_total": {
+              "value": 0.0746,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_015"
+            },
+            "nearby_object_ids": [
+              "SHELF_A",
+              "SHELF_B"
+            ],
+            "nearby_zone_ids": [
+              "aisles",
+              "staging"
+            ],
+            "examined": false
+          },
+          {
+            "rank": 7,
+            "xy": [
+              3.338,
+              3.263
+            ],
+            "share_of_total": {
+              "value": 0.0538,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_016"
+            },
+            "nearby_object_ids": [
+              "SHELF_A",
+              "SHELF_B"
+            ],
+            "nearby_zone_ids": [
+              "aisles",
+              "staging"
+            ],
+            "examined": false
+          },
+          {
+            "rank": 8,
+            "xy": [
+              7.488,
+              3.338
+            ],
+            "share_of_total": {
+              "value": 0.0513,
+              "unit": "ratio",
+              "fact_id": "f_iaf721_017"
+            },
+            "nearby_object_ids": [
+              "SHELF_A",
+              "SHELF_B"
+            ],
+            "nearby_zone_ids": [
+              "aisles",
+              "staging"
+            ],
+            "examined": false
+          }
+        ],
+        "batches_used": [
+          "sb_5d0a216a21de",
+          "sb_9425af669c72",
+          "sb_c0efaf479af5"
+        ],
+        "threshold_share": 0.05
+      },
+      "fact_ids": [
+        "f_iaf721_010",
+        "f_iaf721_011",
+        "f_iaf721_012",
+        "f_iaf721_013",
+        "f_iaf721_014",
+        "f_iaf721_015",
+        "f_iaf721_016",
+        "f_iaf721_017"
+      ]
+    },
+    {
+      "i": 3,
+      "thought": "I have initial data. The batch shows a 0.9 success rate with a very tight min_gap of 0.0225 m and 4 \"no_path_static\" failures. The top pinch point is at [[n?], [n?]] near PALLET1 and SHELF_A. Let me examine the gap at that location and the objects there.",
+      "tool": "get_gap_at",
+      "args": {
+        "xy": [
+          3.338,
+          1.688
+        ]
+      },
+      "result_summary": {
+        "ok": true,
+        "xy": [
+          3.338,
+          1.688
+        ],
+        "in_obstacle": false,
+        "nearest_obstacle_m": {
+          "value": 0.285,
+          "unit": "m",
+          "fact_id": "f_iaf721_018"
+        },
+        "gap_m": {
+          "value": 0.5701,
+          "unit": "m",
+          "fact_id": "f_iaf721_019"
+        },
+        "robot_width_m": {
+          "value": 0.58,
+          "unit": "m",
+          "fact_id": "f_iaf721_020"
+        },
+        "gap_margin_m": {
+          "value": -0.0099,
+          "unit": "m",
+          "fact_id": "f_iaf721_021"
+        }
+      },
+      "fact_ids": [
+        "f_iaf721_018",
+        "f_iaf721_019",
+        "f_iaf721_020",
+        "f_iaf721_021"
+      ]
+    },
+    {
+      "i": 4,
+      "thought": "",
+      "tool": "get_objects_near",
+      "args": {
+        "xy": [
+          3.338,
+          1.688
+        ],
+        "r": 1
+      },
+      "result_summary": {
+        "ok": true,
+        "xy": [
+          3.338,
+          1.688
+        ],
+        "r": 1.0,
+        "objects": [
+          {
+            "id": "PALLET1",
+            "label": "pallet",
+            "movable": true,
+            "fragile": false,
+            "center_xy": [
+              4.015,
+              1.01
+            ],
+            "distance_m": {
+              "value": 0.2884,
+              "unit": "m",
+              "fact_id": "f_iaf721_022"
+            },
+            "confidence": 1.0
+          },
+          {
+            "id": "SHELF_A",
+            "label": "shelf",
+            "movable": false,
+            "fragile": false,
+            "center_xy": [
+              5.265,
+              2.51
+            ],
+            "distance_m": {
+              "value": 0.522,
+              "unit": "m",
+              "fact_id": "f_iaf721_023"
+            },
+            "confidence": 1.0
+          }
+        ],
+        "zone_ids": [
+          "staging"
+        ]
+      },
+      "fact_ids": [
+        "f_iaf721_022",
+        "f_iaf721_023"
+      ]
+    },
+    {
+      "i": 5,
+      "thought": "Critical finding at the top pinch point [[n?], [n?]]: the free gap is 0.5701 m but the robot width is 0.58 m, giving a negative gap margin of -0.0099 m [f_iaf721_019, f_iaf721_020, f_iaf721_021]. The nearest obstacle is the movable PALLET1 at 0.2884 m [f_iaf721_022]. This static clearance shortfall explains the \"no_path_static\" failures and low success rate.\n\nHypothesis: PALLET1 encroaches on the path, squeezing the gap below the robot's width. Moving PALLET1 away should widen the gap and raise success.\n\nLet me run a probe moving PALLET1 away from the pinch point.",
+      "tool": "run_probe",
+      "args": {
+        "hypothesis": "Moving PALLET1 away from pinch point [3.338, 1.688] widens the gap above the robot width (0.58 m), eliminating the static no-path failures and raising success rate.",
+        "overrides": {
+          "move": {
+            "PALLET1": {
+              "dx": 0.5,
+              "dy": -0.5,
+              "dyaw": 0
+            }
+          }
+        },
+        "n_episodes": 30
+      },
+      "result_summary": {
+        "ok": false,
+        "error": "numbers ['3.338', '1.688', '0.58'] are not values of the cited facts; every number must come from a cited tool fact"
+      },
+      "fact_ids": []
+    },
+    {
+      "i": 6,
+      "thought": "The hypothesis text contained uncited numbers. Let me re-run the probe with a hypothesis that references the cited facts properly.",
+      "tool": "run_probe",
+      "args": {
+        "hypothesis": "Moving PALLET1 away from the top pinch point widens the gap above the robot width [f_iaf721_020], eliminating the negative gap margin [f_iaf721_021] and the static no-path failures, raising success rate.",
+        "overrides": {
+          "move": {
+            "PALLET1": {
+              "dx": 0.5,
+              "dy": -0.5,
+              "dyaw": 0
+            }
+          }
+        },
+        "n_episodes": 30
+      },
+      "result_summary": {
+        "ok": true,
+        "probe_id": "sb_7c72dd6fafbe",
+        "overrides": {
+          "move": {
+            "PALLET1": {
+              "dx": 0.5,
+              "dy": -0.5,
+              "dyaw": 0.0
+            }
+          }
+        },
+        "density": "normal",
+        "robot_id": "mir_mir250",
+        "baseline_ref": "sb_c0efaf479af5",
+        "ran_baseline_probe": false,
+        "success_rate": {
+          "value": 0.9,
+          "unit": "ratio",
+          "fact_id": "f_iaf721_024"
+        },
+        "ci95_low": {
+          "value": 0.7438,
+          "unit": "ratio",
+          "fact_id": "f_iaf721_025"
+        },
+        "ci95_high": {
+          "value": 0.9654,
+          "unit": "ratio",
+          "fact_id": "f_iaf721_026"
+        },
+        "n_episodes": {
+          "value": 30,
+          "unit": "episodes",
+          "fact_id": "f_iaf721_027"
+        },
+        "baseline_success_rate": {
+          "value": 0.875,
+          "unit": "ratio",
+          "fact_id": "f_iaf721_028"
+        },
+        "improvement": {
+          "value": 0.025,
+          "unit": "ratio",
+          "fact_id": "f_iaf721_029"
+        },
+        "ci_half_width": {
+          "value": 0.1108,
+          "unit": "ratio",
+          "fact_id": "f_iaf721_030"
+        },
+        "experiment_id": "ex_iaf721_01",
+        "kind": "move_object",
+        "outcome": "inconclusive",
+        "improved_beyond_ci": false,
+        "experiments_left": 5
+      },
+      "fact_ids": [
+        "f_iaf721_024",
+        "f_iaf721_025",
+        "f_iaf721_026",
+        "f_iaf721_027",
+        "f_iaf721_028",
+        "f_iaf721_029",
+        "f_iaf721_030"
+      ]
+    },
+    {
+      "i": 7,
+      "thought": "The first probe was inconclusive \u2014 moving PALLET1 improved success by only 0.025, which is within the CI half-width of 0.1108 [f_iaf721_029, f_iaf721_030]. The hypothesis is not confirmed. The min_gap of 0.0225 m [f_iaf721_006] suggests a much tighter spot elsewhere. Let me check the gap at the second-ranked bottleneck.",
+      "tool": "get_gap_at",
+      "args": {
+        "xy": [
+          1.688,
+          3.238
+        ]
+      },
+      "result_summary": {
+        "ok": true,
+        "xy": [
+          1.688,
+          3.238
+        ],
+        "in_obstacle": false,
+        "nearest_obstacle_m": {
+          "value": 0.535,
+          "unit": "m",
+          "fact_id": "f_iaf721_031"
+        },
+        "gap_m": {
+          "value": 1.07,
+          "unit": "m",
+          "fact_id": "f_iaf721_032"
+        },
+        "robot_width_m": {
+          "value": 0.58,
+          "unit": "m",
+          "fact_id": "f_iaf721_033"
+        },
+        "gap_margin_m": {
+          "value": 0.49,
+          "unit": "m",
+          "fact_id": "f_iaf721_034"
+        }
+      },
+      "fact_ids": [
+        "f_iaf721_031",
+        "f_iaf721_032",
+        "f_iaf721_033",
+        "f_iaf721_034"
+      ]
+    },
+    {
+      "i": 8,
+      "thought": "",
+      "tool": "get_objects_near",
+      "args": {
+        "xy": [
+          1.688,
+          3.238
+        ],
+        "r": 1
+      },
+      "result_summary": {
+        "ok": true,
+        "xy": [
+          1.688,
+          3.238
+        ],
+        "r": 1.0,
+        "objects": [
+          {
+            "id": "SHELF_A",
+            "label": "shelf",
+            "movable": false,
+            "fragile": false,
+            "center_xy": [
+              5.265,
+              2.51
+            ],
+            "distance_m": {
+              "value": 0.5385,
+              "unit": "m",
+              "fact_id": "f_iaf721_035"
+            },
+            "confidence": 1.0
+          },
+          {
+            "id": "SHELF_B",
+            "label": "shelf",
+            "movable": false,
+            "fragile": false,
+            "center_xy": [
+              5.265,
+              4.31
+            ],
+            "distance_m": {
+              "value": 0.8384,
+              "unit": "m",
+              "fact_id": "f_iaf721_036"
+            },
+            "confidence": 1.0
+          }
+        ],
+        "zone_ids": [
+          "aisles"
+        ]
+      },
+      "fact_ids": [
+        "f_iaf721_035",
+        "f_iaf721_036"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "experiment_id": "ex_iaf721_01",
+      "robot_id": "mir_mir250",
+      "hypothesis": "Moving PALLET1 away from the top pinch point widens the gap above the robot width [f_iaf721_020], eliminating the negative gap margin [f_iaf721_021] and the static no-path failures, raising success rate.",
+      "kind": "move_object",
+      "change": {
+        "move": {
+          "PALLET1": {
+            "dx": 0.5,
+            "dy": -0.5,
+            "dyaw": 0.0
+          }
+        },
+        "density": "normal"
+      },
+      "batch_id": "sb_7c72dd6fafbe",
+      "baseline_fact_ids": [
+        "f_iaf721_028"
+      ],
+      "result_fact_ids": [
+        "f_iaf721_024",
+        "f_iaf721_025",
+        "f_iaf721_026",
+        "f_iaf721_027",
+        "f_iaf721_029",
+        "f_iaf721_030"
+      ],
+      "outcome": "inconclusive",
+      "next_action": "conclude",
+      "conclusion": "Hypothesis inconclusive: success-rate change [f_iaf721_029] vs probe CI half-width [f_iaf721_030] (probe [f_iaf721_024] vs baseline [f_iaf721_028])."
+    }
+  ],
+  "findings": [],
+  "facts": [
+    {
+      "fact_id": "f_iaf721_001",
+      "value": 0.9,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir250, quiet traffic, optimistic geometry (sb_32365863145e)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_002",
+      "value": 0.7695,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir250, quiet traffic, optimistic geometry (sb_32365863145e)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_003",
+      "value": 0.9604,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir250, quiet traffic, optimistic geometry (sb_32365863145e)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_004",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir250, quiet traffic, optimistic geometry (sb_32365863145e)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_005",
+      "value": 123.8,
+      "unit": "s",
+      "label": "Median mission time, mir_mir250, quiet traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_006",
+      "value": 0.0225,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir250, quiet traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_007",
+      "value": 0.575,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir250, quiet traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_008",
+      "value": 0.875,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir250, quiet traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_009",
+      "value": 4.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir250, quiet traffic, optimistic geometry (sb_32365863145e)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step1"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_010",
+      "value": 0.1622,
+      "unit": "ratio",
+      "label": "Pinch Map spot #1: share of accumulated stop/near-miss/blocked score within 0.5 m, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step2"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_011",
+      "value": 0.1288,
+      "unit": "ratio",
+      "label": "Pinch Map spot #2: share of accumulated stop/near-miss/blocked score within 0.5 m, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step2"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_012",
+      "value": 0.1263,
+      "unit": "ratio",
+      "label": "Pinch Map spot #3: share of accumulated stop/near-miss/blocked score within 0.5 m, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step2"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_013",
+      "value": 0.0769,
+      "unit": "ratio",
+      "label": "Pinch Map spot #4: share of accumulated stop/near-miss/blocked score within 0.5 m, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step2"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_014",
+      "value": 0.0753,
+      "unit": "ratio",
+      "label": "Pinch Map spot #5: share of accumulated stop/near-miss/blocked score within 0.5 m, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step2"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_015",
+      "value": 0.0746,
+      "unit": "ratio",
+      "label": "Pinch Map spot #6: share of accumulated stop/near-miss/blocked score within 0.5 m, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step2"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_016",
+      "value": 0.0538,
+      "unit": "ratio",
+      "label": "Pinch Map spot #7: share of accumulated stop/near-miss/blocked score within 0.5 m, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step2"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_017",
+      "value": 0.0513,
+      "unit": "ratio",
+      "label": "Pinch Map spot #8: share of accumulated stop/near-miss/blocked score within 0.5 m, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step2"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_018",
+      "value": 0.285,
+      "unit": "m",
+      "label": "Distance from (3.34, 1.69) to nearest obstacle (nominal grid)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step3"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_019",
+      "value": 0.5701,
+      "unit": "m",
+      "label": "Approximate free gap through (3.34, 1.69) (2 x nearest-obstacle distance, nominal grid)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step3"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_020",
+      "value": 0.58,
+      "unit": "m",
+      "label": "Footprint width, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step3"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_021",
+      "value": -0.0099,
+      "unit": "m",
+      "label": "Approximate gap minus robot width at (3.34, 1.69)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step3"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_022",
+      "value": 0.2884,
+      "unit": "m",
+      "label": "Distance from (3.34, 1.69) to the edge of object PALLET1 (pallet)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step4"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_023",
+      "value": 0.522,
+      "unit": "m",
+      "label": "Distance from (3.34, 1.69) to the edge of object SHELF_A (shelf)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step4"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_024",
+      "value": 0.9,
+      "unit": "ratio",
+      "label": "Probe sb_7c72dd6fafbe success rate ({\"density\": \"normal\", \"overrides\": {\"move\": {\"PALLET1\": {\"dx\": 0.5, \"dy\": -0.5, \"dyaw\": 0.0}}}, \"robot_id\": \"mir_mir250\"}, nominal geometry)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step6"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_025",
+      "value": 0.7438,
+      "unit": "ratio",
+      "label": "Probe sb_7c72dd6fafbe 95% CI low",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step6"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_026",
+      "value": 0.9654,
+      "unit": "ratio",
+      "label": "Probe sb_7c72dd6fafbe 95% CI high",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step6"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_027",
+      "value": 30.0,
+      "unit": "episodes",
+      "label": "Probe sb_7c72dd6fafbe episodes",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step6"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_028",
+      "value": 0.875,
+      "unit": "ratio",
+      "label": "Baseline success rate for probe sb_7c72dd6fafbe (sb_c0efaf479af5, mir_mir250)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step6"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_029",
+      "value": 0.025,
+      "unit": "ratio",
+      "label": "Probe sb_7c72dd6fafbe success-rate change vs baseline",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step6"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_030",
+      "value": 0.1108,
+      "unit": "ratio",
+      "label": "Probe sb_7c72dd6fafbe 95% CI half-width",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step6"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_031",
+      "value": 0.535,
+      "unit": "m",
+      "label": "Distance from (1.69, 3.24) to nearest obstacle (nominal grid)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step7"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_032",
+      "value": 1.07,
+      "unit": "m",
+      "label": "Approximate free gap through (1.69, 3.24) (2 x nearest-obstacle distance, nominal grid)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step7"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_033",
+      "value": 0.58,
+      "unit": "m",
+      "label": "Footprint width, mir_mir250",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step7"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_034",
+      "value": 0.49,
+      "unit": "m",
+      "label": "Approximate gap minus robot width at (1.69, 3.24)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step7"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_035",
+      "value": 0.5385,
+      "unit": "m",
+      "label": "Distance from (1.69, 3.24) to the edge of object SHELF_A (shelf)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step8"
+      }
+    },
+    {
+      "fact_id": "f_iaf721_036",
+      "value": 0.8384,
+      "unit": "m",
+      "label": "Distance from (1.69, 3.24) to the edge of object SHELF_B (shelf)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_af72142b9b#step8"
+      }
+    }
+  ],
+  "stop_reason": "max_steps",
+  "robot_id": "mir_mir250",
+  "policy": "llm",
+  "sim_runs": 1,
+  "sim_source": "jobs.sim.api"
+}

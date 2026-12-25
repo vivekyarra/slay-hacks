@@ -1,0 +1,124 @@
+{
+  "writer": "hybrid",
+  "mode": "live",
+  "analysis_id": "an_ref_storeroom_01",
+  "sections": {
+    "summary": {
+      "llm_calls": 2,
+      "first_pass_errors": 1,
+      "regenerated": true,
+      "errors_after_regeneration": 1,
+      "sentences_removed": 1,
+      "fallback": null,
+      "allowed_facts": 26,
+      "tokens_out": 3806,
+      "first_pass_words": 131,
+      "errors_first_pass_types": [
+        "untagged_number"
+      ],
+      "wall_s": 13.4
+    },
+    "why|otto_100": {
+      "llm_calls": 2,
+      "first_pass_errors": 3,
+      "regenerated": true,
+      "errors_after_regeneration": 1,
+      "sentences_removed": 1,
+      "fallback": null,
+      "allowed_facts": 28,
+      "tokens_out": 7989,
+      "first_pass_words": 119,
+      "errors_first_pass_types": [
+        "value_mismatch"
+      ],
+      "wall_s": 20.7
+    },
+    "why|pudu_t300": {
+      "llm_calls": 1,
+      "first_pass_errors": 0,
+      "regenerated": false,
+      "errors_after_regeneration": null,
+      "sentences_removed": 0,
+      "fallback": null,
+      "allowed_facts": 28,
+      "tokens_out": 2263,
+      "first_pass_words": 136,
+      "errors_first_pass_types": [],
+      "wall_s": 6.6
+    },
+    "why|mir_mir100": {
+      "llm_calls": 2,
+      "first_pass_errors": 1,
+      "regenerated": true,
+      "errors_after_regeneration": 0,
+      "sentences_removed": 0,
+      "fallback": null,
+      "allowed_facts": 30,
+      "tokens_out": 4699,
+      "first_pass_words": 124,
+      "errors_first_pass_types": [
+        "value_mismatch"
+      ],
+      "wall_s": 14.1
+    },
+    "why|mir_mir250": {
+      "llm_calls": 1,
+      "first_pass_errors": 0,
+      "regenerated": false,
+      "errors_after_regeneration": null,
+      "sentences_removed": 0,
+      "fallback": null,
+      "allowed_facts": 31,
+      "tokens_out": 3944,
+      "first_pass_words": 128,
+      "errors_first_pass_types": [],
+      "wall_s": 10.5
+    },
+    "investigation": {
+      "llm_calls": 1,
+      "first_pass_errors": 0,
+      "regenerated": false,
+      "errors_after_regeneration": null,
+      "sentences_removed": 0,
+      "fallback": null,
+      "allowed_facts": 10,
+      "tokens_out": 2072,
+      "first_pass_words": 138,
+      "errors_first_pass_types": [],
+      "wall_s": 6.1
+    },
+    "tradeoffs": {
+      "llm_calls": 1,
+      "first_pass_errors": 0,
+      "regenerated": false,
+      "errors_after_regeneration": null,
+      "sentences_removed": 0,
+      "fallback": null,
+      "allowed_facts": 32,
+      "tokens_out": 3169,
+      "first_pass_words": 170,
+      "errors_first_pass_types": [],
+      "wall_s": 8.5
+    }
+  },
+  "totals": {
+    "sections": 7,
+    "llm_calls": 10,
+    "first_pass_errors": 5,
+    "regenerations": 3,
+    "sentences_removed": 2,
+    "fallbacks": []
+  },
+  "final_check": {
+    "ok": true,
+    "errors": 0
+  },
+  "required_blocks": {
+    "comparison_table": true,
+    "verdict_rule_tables": true,
+    "awaiting_review_labels": true,
+    "how_we_investigated": true,
+    "sources": true
+  },
+  "wall_s": 23.7
+}

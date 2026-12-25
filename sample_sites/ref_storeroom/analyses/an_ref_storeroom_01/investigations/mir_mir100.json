@@ -1,0 +1,1385 @@
+{
+  "investigation_id": "inv_fc10c27957",
+  "analysis_id": "an_ref_storeroom_01",
+  "model_id": "nvidia/Nemotron-3.5-Super-VL",
+  "mode": "live",
+  "steps": [
+    {
+      "i": 1,
+      "thought": "",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_03df66d32580"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir100",
+        "batches": [
+          {
+            "batch_id": "sb_03df66d32580",
+            "density": "quiet",
+            "bound": "conservative",
+            "success_rate": {
+              "value": 0.875,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_001"
+            },
+            "ci95_low": {
+              "value": 0.7389,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_002"
+            },
+            "ci95_high": {
+              "value": 0.9454,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_003"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_ifc10c_004"
+            },
+            "median_mission_s": {
+              "value": 144.7,
+              "unit": "s",
+              "fact_id": "f_ifc10c_005"
+            },
+            "min_gap_m": {
+              "value": 0.0275,
+              "unit": "m",
+              "fact_id": "f_ifc10c_006"
+            },
+            "near_miss_per_mission": {
+              "value": 0.75,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_007"
+            },
+            "stops_per_mission": {
+              "value": 1.225,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_008"
+            },
+            "fail_reasons": {
+              "no_path_static": {
+                "value": 5,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_009"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_ifc10c_001",
+        "f_ifc10c_002",
+        "f_ifc10c_003",
+        "f_ifc10c_004",
+        "f_ifc10c_005",
+        "f_ifc10c_006",
+        "f_ifc10c_007",
+        "f_ifc10c_008",
+        "f_ifc10c_009"
+      ]
+    },
+    {
+      "i": 2,
+      "thought": "",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_1b2444254746"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir100",
+        "batches": [
+          {
+            "batch_id": "sb_1b2444254746",
+            "density": "peak",
+            "bound": "optimistic",
+            "success_rate": {
+              "value": 0.825,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_010"
+            },
+            "ci95_low": {
+              "value": 0.6805,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_011"
+            },
+            "ci95_high": {
+              "value": 0.9125,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_012"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_ifc10c_013"
+            },
+            "median_mission_s": {
+              "value": 161.5,
+              "unit": "s",
+              "fact_id": "f_ifc10c_014"
+            },
+            "min_gap_m": {
+              "value": 0.0275,
+              "unit": "m",
+              "fact_id": "f_ifc10c_015"
+            },
+            "near_miss_per_mission": {
+              "value": 3.925,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_016"
+            },
+            "stops_per_mission": {
+              "value": 7.1,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_017"
+            },
+            "fail_reasons": {
+              "collision": {
+                "value": 2,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_018"
+              },
+              "no_path_static": {
+                "value": 5,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_019"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_ifc10c_010",
+        "f_ifc10c_011",
+        "f_ifc10c_012",
+        "f_ifc10c_013",
+        "f_ifc10c_014",
+        "f_ifc10c_015",
+        "f_ifc10c_016",
+        "f_ifc10c_017",
+        "f_ifc10c_018",
+        "f_ifc10c_019"
+      ]
+    },
+    {
+      "i": 3,
+      "thought": "",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_37cdbf0abde7"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir100",
+        "batches": [
+          {
+            "batch_id": "sb_37cdbf0abde7",
+            "density": "peak",
+            "bound": "conservative",
+            "success_rate": {
+              "value": 0.825,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_020"
+            },
+            "ci95_low": {
+              "value": 0.6805,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_021"
+            },
+            "ci95_high": {
+              "value": 0.9125,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_022"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_ifc10c_023"
+            },
+            "median_mission_s": {
+              "value": 161.5,
+              "unit": "s",
+              "fact_id": "f_ifc10c_024"
+            },
+            "min_gap_m": {
+              "value": 0.0275,
+              "unit": "m",
+              "fact_id": "f_ifc10c_025"
+            },
+            "near_miss_per_mission": {
+              "value": 3.925,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_026"
+            },
+            "stops_per_mission": {
+              "value": 7.1,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_027"
+            },
+            "fail_reasons": {
+              "collision": {
+                "value": 2,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_028"
+              },
+              "no_path_static": {
+                "value": 5,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_029"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_ifc10c_020",
+        "f_ifc10c_021",
+        "f_ifc10c_022",
+        "f_ifc10c_023",
+        "f_ifc10c_024",
+        "f_ifc10c_025",
+        "f_ifc10c_026",
+        "f_ifc10c_027",
+        "f_ifc10c_028",
+        "f_ifc10c_029"
+      ]
+    },
+    {
+      "i": 4,
+      "thought": "",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_605a9842767b"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir100",
+        "batches": [
+          {
+            "batch_id": "sb_605a9842767b",
+            "density": "quiet",
+            "bound": "optimistic",
+            "success_rate": {
+              "value": 0.875,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_030"
+            },
+            "ci95_low": {
+              "value": 0.7389,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_031"
+            },
+            "ci95_high": {
+              "value": 0.9454,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_032"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_ifc10c_033"
+            },
+            "median_mission_s": {
+              "value": 144.7,
+              "unit": "s",
+              "fact_id": "f_ifc10c_034"
+            },
+            "min_gap_m": {
+              "value": 0.0275,
+              "unit": "m",
+              "fact_id": "f_ifc10c_035"
+            },
+            "near_miss_per_mission": {
+              "value": 0.75,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_036"
+            },
+            "stops_per_mission": {
+              "value": 1.225,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_037"
+            },
+            "fail_reasons": {
+              "no_path_static": {
+                "value": 5,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_038"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_ifc10c_030",
+        "f_ifc10c_031",
+        "f_ifc10c_032",
+        "f_ifc10c_033",
+        "f_ifc10c_034",
+        "f_ifc10c_035",
+        "f_ifc10c_036",
+        "f_ifc10c_037",
+        "f_ifc10c_038"
+      ]
+    },
+    {
+      "i": 5,
+      "thought": "",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_66564fd490c1"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir100",
+        "batches": [
+          {
+            "batch_id": "sb_66564fd490c1",
+            "density": "quiet",
+            "bound": "nominal",
+            "success_rate": {
+              "value": 0.875,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_039"
+            },
+            "ci95_low": {
+              "value": 0.7389,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_040"
+            },
+            "ci95_high": {
+              "value": 0.9454,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_041"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_ifc10c_042"
+            },
+            "median_mission_s": {
+              "value": 144.7,
+              "unit": "s",
+              "fact_id": "f_ifc10c_043"
+            },
+            "min_gap_m": {
+              "value": 0.0275,
+              "unit": "m",
+              "fact_id": "f_ifc10c_044"
+            },
+            "near_miss_per_mission": {
+              "value": 0.75,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_045"
+            },
+            "stops_per_mission": {
+              "value": 1.225,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_046"
+            },
+            "fail_reasons": {
+              "no_path_static": {
+                "value": 5,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_047"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_ifc10c_039",
+        "f_ifc10c_040",
+        "f_ifc10c_041",
+        "f_ifc10c_042",
+        "f_ifc10c_043",
+        "f_ifc10c_044",
+        "f_ifc10c_045",
+        "f_ifc10c_046",
+        "f_ifc10c_047"
+      ]
+    },
+    {
+      "i": 6,
+      "thought": "",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_6d6729f9de89"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir100",
+        "batches": [
+          {
+            "batch_id": "sb_6d6729f9de89",
+            "density": "normal",
+            "bound": "conservative",
+            "success_rate": {
+              "value": 0.875,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_048"
+            },
+            "ci95_low": {
+              "value": 0.7389,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_049"
+            },
+            "ci95_high": {
+              "value": 0.9454,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_050"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_ifc10c_051"
+            },
+            "median_mission_s": {
+              "value": 151.9,
+              "unit": "s",
+              "fact_id": "f_ifc10c_052"
+            },
+            "min_gap_m": {
+              "value": 0.0275,
+              "unit": "m",
+              "fact_id": "f_ifc10c_053"
+            },
+            "near_miss_per_mission": {
+              "value": 1.75,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_054"
+            },
+            "stops_per_mission": {
+              "value": 2.925,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_055"
+            },
+            "fail_reasons": {
+              "no_path_static": {
+                "value": 5,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_056"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_ifc10c_048",
+        "f_ifc10c_049",
+        "f_ifc10c_050",
+        "f_ifc10c_051",
+        "f_ifc10c_052",
+        "f_ifc10c_053",
+        "f_ifc10c_054",
+        "f_ifc10c_055",
+        "f_ifc10c_056"
+      ]
+    },
+    {
+      "i": 7,
+      "thought": "",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_849435d8d9f3"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir100",
+        "batches": [
+          {
+            "batch_id": "sb_849435d8d9f3",
+            "density": "normal",
+            "bound": "nominal",
+            "success_rate": {
+              "value": 0.875,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_057"
+            },
+            "ci95_low": {
+              "value": 0.7389,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_058"
+            },
+            "ci95_high": {
+              "value": 0.9454,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_059"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_ifc10c_060"
+            },
+            "median_mission_s": {
+              "value": 151.9,
+              "unit": "s",
+              "fact_id": "f_ifc10c_061"
+            },
+            "min_gap_m": {
+              "value": 0.0275,
+              "unit": "m",
+              "fact_id": "f_ifc10c_062"
+            },
+            "near_miss_per_mission": {
+              "value": 1.75,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_063"
+            },
+            "stops_per_mission": {
+              "value": 2.925,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_064"
+            },
+            "fail_reasons": {
+              "no_path_static": {
+                "value": 5,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_065"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_ifc10c_057",
+        "f_ifc10c_058",
+        "f_ifc10c_059",
+        "f_ifc10c_060",
+        "f_ifc10c_061",
+        "f_ifc10c_062",
+        "f_ifc10c_063",
+        "f_ifc10c_064",
+        "f_ifc10c_065"
+      ]
+    },
+    {
+      "i": 8,
+      "thought": "",
+      "tool": "get_batch_summary",
+      "args": {
+        "batch_id": "sb_c9e6d358e6f0"
+      },
+      "result_summary": {
+        "ok": true,
+        "robot_id": "mir_mir100",
+        "batches": [
+          {
+            "batch_id": "sb_c9e6d358e6f0",
+            "density": "normal",
+            "bound": "optimistic",
+            "success_rate": {
+              "value": 0.875,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_066"
+            },
+            "ci95_low": {
+              "value": 0.7389,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_067"
+            },
+            "ci95_high": {
+              "value": 0.9454,
+              "unit": "ratio",
+              "fact_id": "f_ifc10c_068"
+            },
+            "n_episodes": {
+              "value": 40,
+              "unit": "episodes",
+              "fact_id": "f_ifc10c_069"
+            },
+            "median_mission_s": {
+              "value": 151.9,
+              "unit": "s",
+              "fact_id": "f_ifc10c_070"
+            },
+            "min_gap_m": {
+              "value": 0.0275,
+              "unit": "m",
+              "fact_id": "f_ifc10c_071"
+            },
+            "near_miss_per_mission": {
+              "value": 1.75,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_072"
+            },
+            "stops_per_mission": {
+              "value": 2.925,
+              "unit": "per mission",
+              "fact_id": "f_ifc10c_073"
+            },
+            "fail_reasons": {
+              "no_path_static": {
+                "value": 5,
+                "unit": "episodes",
+                "fact_id": "f_ifc10c_074"
+              }
+            }
+          }
+        ]
+      },
+      "fact_ids": [
+        "f_ifc10c_066",
+        "f_ifc10c_067",
+        "f_ifc10c_068",
+        "f_ifc10c_069",
+        "f_ifc10c_070",
+        "f_ifc10c_071",
+        "f_ifc10c_072",
+        "f_ifc10c_073",
+        "f_ifc10c_074"
+      ]
+    }
+  ],
+  "experiments": [],
+  "findings": [],
+  "facts": [
+    {
+      "fact_id": "f_ifc10c_001",
+      "value": 0.875,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir100, quiet traffic, conservative geometry (sb_03df66d32580)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_002",
+      "value": 0.7389,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir100, quiet traffic, conservative geometry (sb_03df66d32580)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_003",
+      "value": 0.9454,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir100, quiet traffic, conservative geometry (sb_03df66d32580)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_004",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir100, quiet traffic, conservative geometry (sb_03df66d32580)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_005",
+      "value": 144.7,
+      "unit": "s",
+      "label": "Median mission time, mir_mir100, quiet traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_006",
+      "value": 0.0275,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir100, quiet traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_007",
+      "value": 0.75,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir100, quiet traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_008",
+      "value": 1.225,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir100, quiet traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_009",
+      "value": 5.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir100, quiet traffic, conservative geometry (sb_03df66d32580)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step1"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_010",
+      "value": 0.825,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir100, peak traffic, optimistic geometry (sb_1b2444254746)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_011",
+      "value": 0.6805,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir100, peak traffic, optimistic geometry (sb_1b2444254746)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_012",
+      "value": 0.9125,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir100, peak traffic, optimistic geometry (sb_1b2444254746)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_013",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir100, peak traffic, optimistic geometry (sb_1b2444254746)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_014",
+      "value": 161.5,
+      "unit": "s",
+      "label": "Median mission time, mir_mir100, peak traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_015",
+      "value": 0.0275,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir100, peak traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_016",
+      "value": 3.925,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir100, peak traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_017",
+      "value": 7.1,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir100, peak traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_018",
+      "value": 2.0,
+      "unit": "episodes",
+      "label": "Failures 'collision', mir_mir100, peak traffic, optimistic geometry (sb_1b2444254746)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_019",
+      "value": 5.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir100, peak traffic, optimistic geometry (sb_1b2444254746)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step2"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_020",
+      "value": 0.825,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir100, peak traffic, conservative geometry (sb_37cdbf0abde7)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_021",
+      "value": 0.6805,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir100, peak traffic, conservative geometry (sb_37cdbf0abde7)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_022",
+      "value": 0.9125,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir100, peak traffic, conservative geometry (sb_37cdbf0abde7)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_023",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir100, peak traffic, conservative geometry (sb_37cdbf0abde7)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_024",
+      "value": 161.5,
+      "unit": "s",
+      "label": "Median mission time, mir_mir100, peak traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_025",
+      "value": 0.0275,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir100, peak traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_026",
+      "value": 3.925,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir100, peak traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_027",
+      "value": 7.1,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir100, peak traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_028",
+      "value": 2.0,
+      "unit": "episodes",
+      "label": "Failures 'collision', mir_mir100, peak traffic, conservative geometry (sb_37cdbf0abde7)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_029",
+      "value": 5.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir100, peak traffic, conservative geometry (sb_37cdbf0abde7)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step3"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_030",
+      "value": 0.875,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir100, quiet traffic, optimistic geometry (sb_605a9842767b)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_031",
+      "value": 0.7389,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir100, quiet traffic, optimistic geometry (sb_605a9842767b)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_032",
+      "value": 0.9454,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir100, quiet traffic, optimistic geometry (sb_605a9842767b)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_033",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir100, quiet traffic, optimistic geometry (sb_605a9842767b)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_034",
+      "value": 144.7,
+      "unit": "s",
+      "label": "Median mission time, mir_mir100, quiet traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_035",
+      "value": 0.0275,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir100, quiet traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_036",
+      "value": 0.75,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir100, quiet traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_037",
+      "value": 1.225,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir100, quiet traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_038",
+      "value": 5.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir100, quiet traffic, optimistic geometry (sb_605a9842767b)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step4"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_039",
+      "value": 0.875,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir100, quiet traffic, nominal geometry (sb_66564fd490c1)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_040",
+      "value": 0.7389,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir100, quiet traffic, nominal geometry (sb_66564fd490c1)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_041",
+      "value": 0.9454,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir100, quiet traffic, nominal geometry (sb_66564fd490c1)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_042",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir100, quiet traffic, nominal geometry (sb_66564fd490c1)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_043",
+      "value": 144.7,
+      "unit": "s",
+      "label": "Median mission time, mir_mir100, quiet traffic, nominal geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_044",
+      "value": 0.0275,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir100, quiet traffic, nominal geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_045",
+      "value": 0.75,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir100, quiet traffic, nominal geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_046",
+      "value": 1.225,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir100, quiet traffic, nominal geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_047",
+      "value": 5.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir100, quiet traffic, nominal geometry (sb_66564fd490c1)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step5"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_048",
+      "value": 0.875,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir100, normal traffic, conservative geometry (sb_6d6729f9de89)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_049",
+      "value": 0.7389,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir100, normal traffic, conservative geometry (sb_6d6729f9de89)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_050",
+      "value": 0.9454,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir100, normal traffic, conservative geometry (sb_6d6729f9de89)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_051",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir100, normal traffic, conservative geometry (sb_6d6729f9de89)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_052",
+      "value": 151.9,
+      "unit": "s",
+      "label": "Median mission time, mir_mir100, normal traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_053",
+      "value": 0.0275,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir100, normal traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_054",
+      "value": 1.75,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir100, normal traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_055",
+      "value": 2.925,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir100, normal traffic, conservative geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_056",
+      "value": 5.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir100, normal traffic, conservative geometry (sb_6d6729f9de89)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step6"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_057",
+      "value": 0.875,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir100, normal traffic, nominal geometry (sb_849435d8d9f3)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_058",
+      "value": 0.7389,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir100, normal traffic, nominal geometry (sb_849435d8d9f3)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_059",
+      "value": 0.9454,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir100, normal traffic, nominal geometry (sb_849435d8d9f3)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_060",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir100, normal traffic, nominal geometry (sb_849435d8d9f3)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_061",
+      "value": 151.9,
+      "unit": "s",
+      "label": "Median mission time, mir_mir100, normal traffic, nominal geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_062",
+      "value": 0.0275,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir100, normal traffic, nominal geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_063",
+      "value": 1.75,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir100, normal traffic, nominal geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_064",
+      "value": 2.925,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir100, normal traffic, nominal geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_065",
+      "value": 5.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir100, normal traffic, nominal geometry (sb_849435d8d9f3)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step7"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_066",
+      "value": 0.875,
+      "unit": "ratio",
+      "label": "Success rate, mir_mir100, normal traffic, optimistic geometry (sb_c9e6d358e6f0)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_067",
+      "value": 0.7389,
+      "unit": "ratio",
+      "label": "Success rate 95% CI low, mir_mir100, normal traffic, optimistic geometry (sb_c9e6d358e6f0)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_068",
+      "value": 0.9454,
+      "unit": "ratio",
+      "label": "Success rate 95% CI high, mir_mir100, normal traffic, optimistic geometry (sb_c9e6d358e6f0)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_069",
+      "value": 40.0,
+      "unit": "episodes",
+      "label": "Episodes, mir_mir100, normal traffic, optimistic geometry (sb_c9e6d358e6f0)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_070",
+      "value": 151.9,
+      "unit": "s",
+      "label": "Median mission time, mir_mir100, normal traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_071",
+      "value": 0.0275,
+      "unit": "m",
+      "label": "Median smallest robot-to-obstacle gap, mir_mir100, normal traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_072",
+      "value": 1.75,
+      "unit": "per mission",
+      "label": "Near-misses per mission, mir_mir100, normal traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_073",
+      "value": 2.925,
+      "unit": "per mission",
+      "label": "Safety stops per mission, mir_mir100, normal traffic, optimistic geometry",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    },
+    {
+      "fact_id": "f_ifc10c_074",
+      "value": 5.0,
+      "unit": "episodes",
+      "label": "Failures 'no_path_static', mir_mir100, normal traffic, optimistic geometry (sb_c9e6d358e6f0)",
+      "origin": {
+        "type": "investigation",
+        "ref": "inv_fc10c27957#step8"
+      }
+    }
+  ],
+  "stop_reason": "max_steps",
+  "robot_id": "mir_mir100",
+  "policy": "llm",
+  "sim_runs": 0,
+  "sim_source": "jobs.sim.api"
+}
