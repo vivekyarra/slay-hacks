@@ -144,8 +144,8 @@ def test_wording_rule(path):
     low = text.lower()
     assert _OLD not in low, f"{path}: old product name"
     for w in _BANNED:
-        if w == "ha" + "ck":   # the event name ("...athon") is allowed
-            pat = r"\bha" + r"ck(?!athon)\w*"
+        if w == "ha" + "ck":   # "...athon" and the event name ("SLAY ...S") are allowed
+            pat = r"(?<!slay )\bha" + r"ck(?!athon)\w*"
         elif w == "to" + "y":
             pat = r"\bto" + r"ys?\b"
         elif w == "de" + "mo":  # the phrase "... video" is allowed
