@@ -198,6 +198,10 @@ Clearance is built for the robots cafés, hotels and warehouses buy today: wheel
 - **Hosted service** so integrators can qualify a site from one scan, with Cosmos Reason 2 and Serverless Jobs switched on at scale.
 - **Homes:** know which home robot fits your living room before it ships.
 
+## Built with AI
+
+Clearance was built fully with AI. **OpenAI Codex** wrote the implementation (iOS app, API, simulator, agents and tests). **Claude Code** handled the final stretch (fixes, CI and documentation), and other AI chat assistants helped with ideas and research along the way. The real-room scan, tape-measure and cardboard-footprint checks were done in person, and every result in this README comes from code and real measurements, not from a model.
+
 ## License
 
 Apache-2.0 ([`LICENSE`](LICENSE)). Third-party software and models: [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md). Nemotron and Cosmos models are used under their NVIDIA model licenses.
