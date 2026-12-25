@@ -13,7 +13,6 @@
 
 | | |
 |---|---|
-| 🎥 **Demo video** | [youtu.be/_rYb3Gqw4gc](https://youtu.be/_rYb3Gqw4gc) |
 | 📄 **Sample report** | [`docs/onsite_clearance_report.md`](docs/onsite_clearance_report.md): a real café, a real scan, real verdicts |
 | 🔬 **Proof of live AI** | [`docs/PROOF.md`](docs/PROOF.md): 90 live Nemotron calls, 0 failed |
 
